@@ -24,6 +24,8 @@ export interface RawDoctorEntry {
   shift: 'Morning' | 'Evening' | 'Morning & Evening';
   nameEn: string;
   nameBn?: string;
+  designationBn?: string;
+  designationEn?: string;
   specialtyEn: string;
   specialtyBn?: string;
   degrees: string;
@@ -154,6 +156,347 @@ export const REAL_SERIAL_CONTACTS: SerialContact[] = [
 
 export const RAW_DOCTORS: RawDoctorEntry[] = [
   {
+    "deptCode": "MED",
+    "shift": "Morning",
+    "nameEn": "Prof. Dr. Md. GKM Shahiduzzaman",
+    "nameBn": "অধ্যাপক ডা. মো. জি.কে.এম শহীদুজ্জামান",
+    "specialtyEn": "Internal Medicine",
+    "degrees": "MBBS (Dhaka), FCPS (Medicine), FACP (USA), Professor & Head, Dept. of Medicine. Medicine Specialist.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "500 =",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "T 215",
+    "doctorMobile": "01711841899",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "309",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "MED",
+    "shift": "Morning & Evening",
+    "nameEn": "Assoc. Prof. Dr. Md. Monoarul Alam",
+    "nameBn": "সহযোগী অধ্যাপক ডা. মো. মনোয়ারুল আলম",
+    "specialtyEn": "Internal Medicine & Critical Care Medicine",
+    "degrees": "MBBS, FCPS (Medicine), MACP (USA), Special Trained in Rheumatology. Associate Professor, Dept. of Medicine. Medicine & Critical Care Medicine Specialist.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "M - 700 = E - 800 =",
+    "followUpVisit": "500 = For 30 Days",
+    "reportVisit": "300 = For 7 Days",
+    "roomExt": "212",
+    "attnExt": "T 218",
+    "doctorMobile": "01722091242",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "319",
+    "lift": "Lift 2",
+    "serialPhone": "01780147246",
+    "notesEn": "Alternate Serial: 01575428859",
+    "notesBn": "বিকল্প সিরিয়াল নম্বর: 01575428859",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          4
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "MED",
+    "shift": "Morning & Evening",
+    "nameEn": "Asst. Prof. Dr. Atiya Ferdous",
+    "nameBn": "সহকারী অধ্যাপক ডা. আতিয়া ফেরদৌস",
+    "specialtyEn": "Medicine",
+    "degrees": "MBBS, FCPS (Medicine), Assistant Professor, Department of Medicine",
+    "workPlace": "DCIMCH",
+    "freshVisit": "M - 500 = E - 600 =",
+    "followUpVisit": "300 =",
+    "reportVisit": "Free with in (3 days)",
+    "roomExt": "",
+    "attnExt": "T218",
+    "doctorMobile": "01734475781",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "312",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "18:30",
+        "end": "20:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "MED",
+    "shift": "Evening",
+    "nameEn": "Prof. Dr. Meherunnesa",
+    "nameBn": "অধ্যাপক ডা. মেহেরুন্নেসা",
+    "specialtyEn": "Internal Medicine",
+    "degrees": "MBBS, FCPS (Medicine), MACP (USA). Professor, Dept. of Medicine. Experienced in Fever, DM, Asthma, Allergy, HTN, Hypothyroidism, & Other Complicated Diseases.",
+    "workPlace": "Ad-Din (Jossor)",
+    "freshVisit": "1000 =",
+    "followUpVisit": "500 = For 30 Days",
+    "reportVisit": "500 = For 7 Days",
+    "roomExt": "640",
+    "attnExt": "T 218",
+    "doctorMobile": "01726503568",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "320",
+    "lift": "Lift 2",
+    "serialPhone": "01989190495",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          2,
+          3,
+          4
+        ],
+        "start": "21:00",
+        "end": "22:00",
+        "labelBn": "রাত শিফট",
+        "labelEn": "Evening Shift"
+      },
+      {
+        "days": [
+          5
+        ],
+        "start": "20:00",
+        "end": "21:00",
+        "labelBn": "শুক্রবার রাত শিফট",
+        "labelEn": "Friday Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "MED",
+    "shift": "Morning & Evening",
+    "nameEn": "Assoc. Prof. Dr. A. E. Md. Muhiuddin Osmani",
+    "nameBn": "সহযোগী অধ্যাপক ডা. এ. ই. মো. মহিউদ্দিন ওসমানী",
+    "specialtyEn": "Internal Medicine & Rheumatology",
+    "degrees": "MBBS, FCPS (Medicine), PGT (Thailand). Associate Professor, Dept. of Medicine. Medicine & Rheumatology Specialist.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "",
+    "reportVisit": "300 =",
+    "roomExt": "",
+    "attnExt": "T 219",
+    "doctorMobile": "01517262640",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "301 / 308",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "On Call available",
+    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
+    "slots": [
+      {
+        "days": [
+          5
+        ],
+        "start": "09:00",
+        "end": "11:00",
+        "bhaban": "bld-1",
+        "room": "301",
+        "lift": "Lift 2",
+        "labelBn": "শুক্রবার সকাল (রুম ৩০১)",
+        "labelEn": "Friday Morning (Room 301)"
+      },
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "bhaban": "bld-1",
+        "room": "308",
+        "lift": "Lift 2",
+        "labelBn": "সন্ধ্যা শিফট (অন কল, রুম ৩০৮)",
+        "labelEn": "Evening Shift (On Call, Rm 308)"
+      }
+    ]
+  },
+  {
+    "deptCode": "MED",
+    "shift": "Evening",
+    "nameEn": "Assoc. Prof. Dr. Mostofa Kamal Chowdhury Adil",
+    "nameBn": "সহযোগী অধ্যাপক ডা. মোস্তফা কামাল চৌধুরী আদিল",
+    "specialtyEn": "Internal Medicine & Endocrinology",
+    "degrees": "MBBS (DMC), FCPS (Medicine), MCPS (Medicine), Member of, ACP & Trained in Advance Endocrinology. Associate Professor, Dept. of Medicine. Medicine & Palliative Care Specialist. Experienced in Diabetes, Thyroid & Hormone Diseases.",
+    "workPlace": "BSMMU",
+    "freshVisit": "1000 =",
+    "followUpVisit": "7 Days 300 = Report For 500 = 30 Days",
+    "reportVisit": "300 =",
+    "roomExt": "207",
+    "attnExt": "T 219",
+    "doctorMobile": "01711125938",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "303",
+    "lift": "Lift 2",
+    "serialPhone": "01346751510",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          2,
+          3
+        ],
+        "start": "20:00",
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "MED",
+    "shift": "Evening",
+    "nameEn": "Dr. Sharmind Meher",
+    "nameBn": "ডা. শারমিন্দ মেহের",
+    "specialtyEn": "Medicine",
+    "degrees": "MBBS (Dhaka), BCS (Health), MRCP(UK), Member, Royal College of Physicians-London, Medicine Specialist.",
+    "workPlace": "Kuwait Bangladesh Friendship Government Hospital, Dhaka",
+    "freshVisit": "600 =",
+    "followUpVisit": "",
+    "reportVisit": "Report - Free. (Within 7 Days)",
+    "roomExt": "",
+    "attnExt": "*6258",
+    "doctorMobile": "01715769629",
+    "chamberOffNotice": "",
+    "bhaban": "bld-2",
+    "room": "206",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          1,
+          3,
+          4
+        ],
+        "start": "18:00",
+        "end": "20:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "MED",
+    "shift": "Evening",
+    "nameEn": "Dr. Maynul Islam",
+    "nameBn": "ডা. মইনুল ইসলাম",
+    "specialtyEn": "Medicine",
+    "degrees": "MBBS, BCS (Health), FCPS (Medicine), Fellowship in Clinical Cardiology (NICVD), Consultant. Dept. of Medicine.",
+    "workPlace": "(NICVD)",
+    "freshVisit": "600 =",
+    "followUpVisit": "400 = After 1 Month",
+    "reportVisit": "Free (Within 7 Days)",
+    "roomExt": "",
+    "attnExt": "*6319 / T 218",
+    "doctorMobile": "01712057084",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "205 / 320",
+    "lift": "Lift -1 / Lift -2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          5
+        ],
+        "start": "18:00",
+        "end": "20:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
     "deptCode": "CARD",
     "shift": "Morning",
     "nameEn": "Prof. Dr. Mohammad Ali",
@@ -231,43 +574,6 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         ],
         "start": "20:00",
         "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "CARD",
-    "shift": "Evening",
-    "nameEn": "Dr. Md. Owashak Faysal Rajib",
-    "nameBn": "ডা. মো. ওয়াশাক ফয়সাল রাজিব",
-    "specialtyEn": "Cardiology",
-    "degrees": "MBBS, BCS (Health), MD (Cardiology) Special Training in Echo Cardiography. Consultant, Dept. of Cardiology. Clinical & Intervention Cardiologist.",
-    "workPlace": "NICVD",
-    "freshVisit": "600 =",
-    "followUpVisit": "300 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "606",
-    "attnExt": "601/605/200/283",
-    "doctorMobile": "01722337683",
-    "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "605",
-    "lift": "Lift 5",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "19:00",
-        "end": "21:00",
         "labelBn": "সন্ধ্যা / বিকাল শিফট",
         "labelEn": "Evening Shift"
       }
@@ -384,41 +690,6 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
   {
     "deptCode": "CARD",
     "shift": "Evening",
-    "nameEn": "Dr. Nusrat Jahan Prianka",
-    "nameBn": "ডা. নুসরাত জাহান প্রিয়াঙ্কা",
-    "specialtyEn": "Cardiology",
-    "degrees": "MBBS, BCS (Health), MD (Cardiology)",
-    "workPlace": "NICVD",
-    "freshVisit": "700 =",
-    "followUpVisit": "",
-    "reportVisit": "Free (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "01704504545",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "320",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          2,
-          4
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "CARD",
-    "shift": "Evening",
     "nameEn": "Asst. Prof. Dr. Md. Mostafa Al Rasel",
     "nameBn": "সহকারী অধ্যাপক ডা. মো. মোস্তফা আল রাসেল",
     "specialtyEn": "Cardiology",
@@ -527,829 +798,6 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         "end": "21:00",
         "labelBn": "সন্ধ্যা / বিকাল শিফট",
         "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "DERM",
-    "shift": "Morning & Evening",
-    "nameEn": "Prof. Dr. Shahadat Hossain",
-    "nameBn": "অধ্যাপক ডা. শাহাদাত হোসেন",
-    "specialtyEn": "Skin & Dermatology",
-    "degrees": "MBBS, DDV, FCPS (Skin & Sex), FRCP (UK), MACP (USA), Laser & Dermato Surgeon (Thailand, South Korea, Italy & India). Ex-Professor, & Head, Dept. of Dermatology & Venreology. Skin, Venreal (Sex), Leprospy & Allergy Specialist.",
-    "workPlace": "ShSMCH (Ex) DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "1000 = For 30 Days",
-    "reportVisit": "Free For 7 Days",
-    "roomExt": "207",
-    "attnExt": "M: T 218 / E: T 219",
-    "doctorMobile": "01819292667",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "316 / 303",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "13:00",
-        "bhaban": "bld-1",
-        "room": "316",
-        "lift": "Lift 2",
-        "labelBn": "সকাল শিফট (রুম ৩১৬)",
-        "labelEn": "Morning Shift (Room 316)"
-      },
-      {
-        "days": [
-          6,
-          1
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "bhaban": "bld-1",
-        "room": "303",
-        "lift": "Lift 2",
-        "labelBn": "সন্ধ্যা শিফট (রুম ৩০৩)",
-        "labelEn": "Evening Shift (Room 303)"
-      }
-    ]
-  },
-  {
-    "deptCode": "DERM",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. Md. Shahid Ullah",
-    "nameBn": "অধ্যাপক ডা. মো. শহিদ উল্লাহ",
-    "specialtyEn": "Skin & Dermatology",
-    "degrees": "MBBS, DDV (DU), DD (Thailand) Ex. Professor. Dept. of Dermatology & Venereology.",
-    "workPlace": "(Ex) DMCH (DCIMCH)",
-    "freshVisit": "1000 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "602",
-    "attnExt": "*6319",
-    "doctorMobile": "01911400388",
-    "chamberOffNotice": "রোগী কল করলে সরাসরি ডাক্তারে নম্বর দিয়ে দিতে হবে। ডাক্তারের সাথে যোগাযোগ করে রোগী আসবে",
-    "bhaban": "bld-3",
-    "room": "206",
-    "lift": "Lift 1",
-    "serialPhone": "01911400388",
-    "notesEn": "Give doctor direct mobile number to caller",
-    "notesBn": "রোগী কল করলে সরাসরি ডাক্তারের মোবাইল নম্বর দিতে হবে",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          2,
-          4
-        ],
-        "start": "11:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "DERM",
-    "shift": "Morning",
-    "nameEn": "Asst. Prof. Dr. Yasmin Ara Zaman",
-    "nameBn": "সহকারী অধ্যাপক ডা. ইয়াসমিন আরা জামান",
-    "specialtyEn": "Skin & Dermatology",
-    "degrees": "MBBS, DDV, FCPS(SKIN VD), Fellowship Anthetic Medicine (Germany). Assistant Professor, Dept. of Dermatology & Venereology. Laser Specialist.",
-    "workPlace": "(DCIMCH)",
-    "freshVisit": "800 =",
-    "followUpVisit": "600 = For 30 Days",
-    "reportVisit": "Free For 15 Days",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01716304555",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "208",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "10:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "DERM",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Sumaiya Parvin",
-    "nameBn": "সহকারী অধ্যাপক ডা. সুমাইয়া পারভীন",
-    "specialtyEn": "Skin & Dermatology",
-    "degrees": "MBBS (SSMC), BCS (Heath), DDV (BSMMU), Assistant Professor, Dept. of Dermatology, Trained in Dermatosurgery, Skin-VD & Allergy Diseases Specialist",
-    "workPlace": "SSMCH Mitford",
-    "freshVisit": "700 =",
-    "followUpVisit": "300 = For 30 Days",
-    "reportVisit": "200 = For 7 Days",
-    "roomExt": "217",
-    "attnExt": "*6319",
-    "doctorMobile": "01728871770",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "207",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "DERM",
-    "shift": "Evening",
-    "nameEn": "Dr. Nasrin Sultana",
-    "nameBn": "ডা. নাসরিন সুলতানা",
-    "specialtyEn": "Skin & Dermatology",
-    "degrees": "MBBS, BCS(Heath), FCPS (Skin & VD)",
-    "workPlace": "ShSMCH",
-    "freshVisit": "500 =",
-    "followUpVisit": "200 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "T 218",
-    "attnExt": "8221",
-    "doctorMobile": "01712107288",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "208",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ENDO",
-    "shift": "Morning & Evening",
-    "nameEn": "Assoc. Prof. Dr. Sazia Afrin Eva",
-    "nameBn": "সহযোগী অধ্যাপক ডা. সাজিয়া আফরিন ইভা",
-    "specialtyEn": "Endocrinology & Diabetology",
-    "degrees": "MBBS, MD (Endrocrinology), Associate Professor, Dept. of Endocrinology, Diabetes, Thyroid & Hormone Specialist. BMDC Reg: A-62901",
-    "workPlace": "DCIMCH",
-    "freshVisit": "Morning 500 = Evening 700 =",
-    "followUpVisit": "300 = For 30 days",
-    "reportVisit": "",
-    "roomExt": "708",
-    "attnExt": "*6319",
-    "doctorMobile": "01674751360",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "202",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "19:30",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ENDO",
-    "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Ruchita Aman",
-    "nameBn": "সহকারী অধ্যাপক ডা. রুচিতা আমান",
-    "specialtyEn": "Endocrinology & Diabetology",
-    "degrees": "MBBS (SSMC), FCPS., Assistant Professor, Dept. of, (Endocrinology & Metabolism), Advanced Training in Endocrinology, (Manchester, UK & Singapore)",
-    "workPlace": "DCIMCH",
-    "freshVisit": "Morning 500 = Evening 700 =",
-    "followUpVisit": "700 = For 30 days",
-    "reportVisit": "Free For 7 Days",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "01730261392",
-    "chamberOffNotice": "অসুস্থতার জন্য অনিদিষ্টকালের জন্য চেম্বার বন্ধ",
-    "bhaban": "bld-1",
-    "room": "318",
-    "lift": "Lift 2",
-    "serialPhone": "10651",
-    "notesEn": "",
-    "notesBn": "",
-    "leaveSpec": {
-      "startDate": "2026-12-01",
-      "endDate": "2028-12-31",
-      "isIndefinite": true,
-      "reasonBn": "অসুস্থতার জন্য অনির্দিষ্টকালের জন্য চেম্বার বন্ধ।",
-      "reasonEn": "Chamber closed indefinitely due to illness."
-    },
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "18:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ENDO",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Yasmin Akhter",
-    "nameBn": "সহযোগী অধ্যাপক ডা. ইয়াসমিন আখতার",
-    "specialtyEn": "Endocrinology & Diabetology",
-    "degrees": "MBBS, MD (Endrocrinology & Metabolism), Member of American Association of Clinical Endocrinolgy. Associate Professor, Dept. of Endocrinology, Diabetes, Thyroid & Hormone Specialist.",
-    "workPlace": "BD Medical",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 30 Days & 800 = After 30 Days",
-    "reportVisit": "300 = For 7 Days",
-    "roomExt": "206",
-    "attnExt": "*6319",
-    "doctorMobile": "01614121143",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "206",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "21:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ENDO",
-    "shift": "Evening",
-    "nameEn": "Dr. Rehnuma Tasnim",
-    "nameBn": "ডা. রেহনুমা তাসনিম",
-    "specialtyEn": "Endocrinology & Metabolism",
-    "degrees": "MBBS (DMC), BCS (Health), MD (Endocrinology & Metabolism), Consultant. Dept. of Endocrinology & Metabolism), Diabetes, Thyroid, Hormone Specialist",
-    "workPlace": "NINSH",
-    "freshVisit": "700 =",
-    "followUpVisit": "After 7 days Visit - 500 =",
-    "reportVisit": "Within 7 days Free",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "202",
-    "lift": "Lift 1",
-    "serialPhone": "10651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ENT",
-    "shift": "Morning",
-    "nameEn": "Dr. Mohuya",
-    "nameBn": "ডা. মহুয়া",
-    "specialtyEn": "ENT (Head & Neck Surgery)",
-    "degrees": "MBBS, Reg.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "200 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "607",
-    "attnExt": "601/605/200/ 283",
-    "doctorMobile": "01856459811",
-    "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "604",
-    "lift": "Lift 5",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "10:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ENT",
-    "shift": "Morning",
-    "nameEn": "Asst. Prof. Dr. Md. Mamunur Rashid",
-    "nameBn": "সহকারী অধ্যাপক ডা. মো. মামুনুর রশিদ",
-    "specialtyEn": "ENT (Head & Neck Surgery)",
-    "degrees": "MBBS. DLO (ENT). ENT Specialist & Head-Neck Surgeon. Consultant, Dept. of ENT & Head-Neck Surgery. BMDC Reg. No: A-99544",
-    "workPlace": "DCIMCH",
-    "freshVisit": "500 =",
-    "followUpVisit": "",
-    "reportVisit": "Free (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01722453555",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "201",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "10:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ENT",
-    "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Md. Shafiqul Islam",
-    "nameBn": "সহকারী অধ্যাপক ডা. মো. শফিকুল ইসলাম",
-    "specialtyEn": "ENT (Head & Neck Surgery)",
-    "degrees": "MBBS, MS (DMC), (Ent & Head-Neck Surgery), Assistant Professor, Head of Dep: ENT. Ear, Nose,Throut Specialist & Head- Neck Surgeon",
-    "workPlace": "DCIMCH",
-    "freshVisit": "M- 600 = E- 1000 =",
-    "followUpVisit": "After 6 days visit- 600 -",
-    "reportVisit": "Free (Within 4 Days)",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01718340760",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "204",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "On Call available · Info Desk: 01998340760",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে · তথ্যের জন্য: 01998340760",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "10:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট (অন কল)",
-        "labelEn": "Morning Shift (On Call)"
-      },
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "19:00",
-        "end": "20:30",
-        "labelBn": "সন্ধ্যা শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ENT",
-    "shift": "Evening",
-    "nameEn": "Dr. Md. Shafiqul Islam",
-    "nameBn": "ডা. মো. শফিকুল ইসলাম",
-    "specialtyEn": "ENT (Head & Neck Surgery)",
-    "degrees": "MBBS, CCD (BIRDEM), MCPS (ENT), DLO (BSMMU). Consultanat, Dept. of ENT, Specialist in ENT & Head - Neck Surgery.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "800 =",
-    "followUpVisit": "300 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "607",
-    "attnExt": "*6319",
-    "doctorMobile": "01711972140",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "201",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "18:00",
-        "end": "20:30",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "HPB",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Akhter Ahmed Shuvo",
-    "nameBn": "সহযোগী অধ্যাপক ডা. আখতার আহমেদ শুভ",
-    "specialtyEn": "General Surgery & Hepatobiliary",
-    "degrees": "MBBS, BCS, FIBS, FCPS (Surgery), FACS (USA), MS (Hepatobiliary & Pancreatic Surgery), Liver Transplant Surgeon (India), Associate Professor & Head of The Dept. Hepatobiliary & Pancreatic Surgeon.",
-    "workPlace": "ShSMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "604",
-    "attnExt": "T 215",
-    "doctorMobile": "01612848278 01784383383",
-    "chamberOffNotice": "09- 12- 26 বুধবার থেকে অনির্দিষ্টকালের জন্য চেম্বারের কার্যক্রম বন্ধ থাকবে।",
-    "bhaban": "bld-1",
-    "room": "310",
-    "lift": "Lift 2",
-    "serialPhone": "01575428859",
-    "notesEn": "",
-    "notesBn": "",
-    "leaveSpec": {
-      "startDate": "2026-12-09",
-      "endDate": "2028-12-31",
-      "isIndefinite": true,
-      "reasonBn": "০৯-১২-২৬ বুধবার থেকে অনির্দিষ্টকালের জন্য চেম্বারের কার্যক্রম বন্ধ থাকবে।",
-      "reasonEn": "Chamber closed indefinitely from Wednesday 09-12-2026."
-    },
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "19:30",
-        "end": "20:30",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GAST",
-    "shift": "Morning & Evening",
-    "nameEn": "Assoc. Prof. Dr. Abdullah Al Yeusuf",
-    "nameBn": "সহযোগী অধ্যাপক ডা. আব্দুল্লাহ আল ইউসুফ",
-    "specialtyEn": "Gastroenterology & Hepatology",
-    "degrees": "MBBS, MD (Hepatology) (Gastroliver), P.G.T-Medicine (BSMMU), Member of APASL (India). Associate Professor, Dept. of Hepatology & Gastroenterology. Gastrointestinal, Liver & Pancreatic Disease Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "M - 500 = E - 800 =",
-    "followUpVisit": "M - 200 = E - 400 =",
-    "reportVisit": "M- 200 = E- 400 = 7 days",
-    "roomExt": "",
-    "attnExt": "*6225",
-    "doctorMobile": "01983683036 01736769608",
-    "chamberOffNotice": "",
-    "bhaban": "bld-2",
-    "room": "302",
-    "lift": "Lift 2",
-    "serialPhone": "01728880645",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "11:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          1,
-          4
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GAST",
-    "shift": "Evening",
-    "nameEn": "Prof. Dr. Jamshed Alam Khan",
-    "nameBn": "অধ্যাপক ডা. জামশেদ আলম খান",
-    "specialtyEn": "Gastroenterology , Hepatology & Medicine Specialist",
-    "degrees": "MBBS, MCPS,FRCS,MACG,MD(Hepatology), Liver,Gastro & Medicine Specialist",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "800 = After 1 Month",
-    "reportVisit": "Report 500 = Within 7 days",
-    "roomExt": "",
-    "attnExt": "T 219",
-    "doctorMobile": "",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "305",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          3,
-          4
-        ],
-        "start": "21:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      },
-      {
-        "days": [
-          5
-        ],
-        "start": "20:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GAST",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Narwana Khaleque",
-    "nameBn": "সহকারী অধ্যাপক ডা. নারওয়ানা খালেক",
-    "specialtyEn": "Hepatology",
-    "degrees": "MBBS (CMC), BCS (Health), MD (Hepatology) , Ex (PG Hospital), Assistant Professor Dept. of Hepatology. Liver and Digestive System Specialist. NGIH Hospital Dhaka. BMDC Reg. No. A- 40004",
-    "workPlace": "National Gastroliver Institute & Hospital Dhaka",
-    "freshVisit": "800 =",
-    "followUpVisit": "",
-    "reportVisit": "300 =",
-    "roomExt": "",
-    "attnExt": "T 215",
-    "doctorMobile": "01727565095",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "309",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GAST",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. S Biswas Sajal",
-    "nameBn": "সহযোগী অধ্যাপক ডা. এস বিশ্বাস সজল",
-    "specialtyEn": "Gastroenterology & Hepatology",
-    "degrees": "MBBS, MD (Gastro), Associate Professor, Dept. of Gastroenterology. Specialist in Gastroenterology & Liver.",
-    "workPlace": "ShSMCH",
-    "freshVisit": "800 =",
-    "followUpVisit": "600 = For 30 Days",
-    "reportVisit": "400 = For 7 days",
-    "roomExt": "",
-    "attnExt": "215",
-    "doctorMobile": "01711247584",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "310",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          3,
-          4
-        ],
-        "start": "20:00",
-        "end": "21:30",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GAST",
-    "shift": "Evening",
-    "nameEn": "Dr. Baharul Alam",
-    "nameBn": "ডা. বাহারুল আলম",
-    "specialtyEn": "Gastroenterology & Hepatology",
-    "degrees": "MBBS, MD (Gastroenterology)",
-    "workPlace": "DCIMCH",
-    "freshVisit": "700 =",
-    "followUpVisit": "300 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "151",
-    "attnExt": "199/200/283",
-    "doctorMobile": "",
-    "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "201",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GYN",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. Begum Hosne Ara",
-    "nameBn": "অধ্যাপক ডা. বেগম হোসনে আরা",
-    "specialtyEn": "Gynecology & Laparoscopic Surgeon",
-    "degrees": "MBBS, FCPS, MS (Obs & Gynae), Professor & Head, Dept. of Obs & Gynae. Obs-Gynae & Laparoscopic Suegeon Specialist",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 30 Days",
-    "reportVisit": "300 For 7 Days",
-    "roomExt": "221",
-    "attnExt": "T 219",
-    "doctorMobile": "01711542929",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "306",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "10:00",
-        "end": "12:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
       }
     ]
   },
@@ -1641,118 +1089,6 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
   {
     "deptCode": "GYN",
     "shift": "Evening",
-    "nameEn": "Dr. Asim Kumar Saha",
-    "nameBn": "ডা. অসীম কুমার সাহা",
-    "specialtyEn": "Gynecology",
-    "degrees": "MBBS, FCPS (Obs & Gynae)",
-    "workPlace": "DCIMCH",
-    "freshVisit": "800 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "T 218",
-    "attnExt": "8221",
-    "doctorMobile": "01970247650",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "208",
-    "lift": "Lift 2",
-    "serialPhone": "01622446662",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          1
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GYN",
-    "shift": "Evening",
-    "nameEn": "Dr. Sabiha Nazneen Popy",
-    "nameBn": "ডা. সাবিহা নাজনীন পপি",
-    "specialtyEn": "Gynecology- infartility",
-    "degrees": "MBBS, FCPS (Obs & Gynae), Fetomaternal Medicine",
-    "workPlace": "BSMMU",
-    "freshVisit": "800 =",
-    "followUpVisit": "500 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "8222",
-    "doctorMobile": "01716067525",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "209",
-    "lift": "Lift 1",
-    "serialPhone": "01622446662",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "16:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GYN",
-    "shift": "Evening",
-    "nameEn": "Dr. Dilruba Yasmin Deena",
-    "nameBn": "ডা. দিলরুবা ইয়াসমিন দীনা",
-    "specialtyEn": "Gynecology-Oncology",
-    "degrees": "MBBS, FCPS (Obs & Gynae), FCPS (Gynae Oncology), Specially Trained in Gynae Cancer Surgery & Colposcopy. Consultant, Dept. of Gynae Oncology. Gynae Obs Specialist & Gynae Cancer Surgeon",
-    "workPlace": "NICRH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "700 = within 3 months",
-    "reportVisit": "300 = For 7 Days",
-    "roomExt": "215",
-    "attnExt": "*6319",
-    "doctorMobile": "01819228201",
-    "chamberOffNotice": "এখন থেকে  আমাদের এখানে চেম্বার করবেন না, কোথায় বসবেন এটা এখনো আমাদের জানায়নি,",
-    "bhaban": "bld-3",
-    "room": "205",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "leaveSpec": {
-      "startDate": "2026-12-01",
-      "endDate": "2028-12-31",
-      "isIndefinite": true,
-      "reasonBn": "এখন থেকে এখানে চেম্বার করবেন না (পরবর্তী তথ্য জানানো হয়নি)।",
-      "reasonEn": "No longer holding chamber here until further notice."
-    },
-    "slots": [
-      {
-        "days": [
-          6,
-          2,
-          3
-        ],
-        "start": "20:30",
-        "end": "21:30",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GYN",
-    "shift": "Evening",
     "nameEn": "Asst. Prof. Dr. Zakia Sultana (Nahid)",
     "nameBn": "সহকারী অধ্যাপক ডা. জাকিয়া সুলতানা (নাহিদ)",
     "specialtyEn": "Gynae Oncology",
@@ -1780,41 +1116,6 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         ],
         "start": "19:00",
         "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "GYN",
-    "shift": "Evening",
-    "nameEn": "Dr. Khandakar Sehneela Tasmin Sumi",
-    "nameBn": "ডা. খন্দকার সেহনীলা তাসমিন সুমি",
-    "specialtyEn": "Gynecology-Maternal-Fetal & High Risk pregnancy",
-    "degrees": "MBBS, FCPS (Obs & Gynae)",
-    "workPlace": "ShSMCH",
-    "freshVisit": "800 =",
-    "followUpVisit": "500 = For 30 days",
-    "reportVisit": "",
-    "roomExt": "708",
-    "attnExt": "199/200/283",
-    "doctorMobile": "01711264692",
-    "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "—",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "16:00",
-        "end": "18:00",
         "labelBn": "সন্ধ্যা / বিকাল শিফট",
         "labelEn": "Evening Shift"
       }
@@ -1909,29 +1210,6 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         "labelEn": "Evening Shift"
       }
     ]
-  },
-  {
-    "deptCode": "GYN",
-    "shift": "Evening",
-    "nameEn": "Dr. Asia Khatun",
-    "nameBn": "ডা. আসিয়া খাতুন",
-    "specialtyEn": "Gynecology",
-    "degrees": "MBBS, MCPS (Obs & Gynae)",
-    "workPlace": "DCIMCH",
-    "freshVisit": "—",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "202",
-    "attnExt": "8222",
-    "doctorMobile": "01716119196",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "317",
-    "lift": "Lift 1",
-    "serialPhone": "01716119196",
-    "notesEn": "On Call available",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
-    "slots": []
   },
   {
     "deptCode": "GYN",
@@ -2039,21 +1317,67 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     ]
   },
   {
-    "deptCode": "HAEM",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Farzana Rahman",
-    "nameBn": "সহযোগী অধ্যাপক ডা. ফারজানা রহমান",
-    "specialtyEn": "Haematology (Blood)",
-    "degrees": "MBBS, FCPS (Haematology)., Associate Professor, Dept of Haematology",
-    "workPlace": "BSMMU",
-    "freshVisit": "1000 =",
-    "followUpVisit": "",
+    "deptCode": "PED",
+    "shift": "Morning & Evening",
+    "nameEn": "Prof. Dr. Marium Begum",
+    "nameBn": "অধ্যাপক ডা. মরিয়ম বেগম",
+    "specialtyEn": "Child/Paediatrics",
+    "degrees": "MBBS, DCH, MD (Paediatrics), Professor & Head, Dept. of Paediatrics. Neonate, Infant & Child Specialist",
+    "workPlace": "DCIMCH",
+    "freshVisit": "M=1000 = E= 1200 =",
+    "followUpVisit": "500 = For 7 Days",
     "reportVisit": "",
-    "roomExt": "503",
-    "attnExt": "232/258",
-    "doctorMobile": "01715089854",
+    "roomExt": "208",
+    "attnExt": "*6225",
+    "doctorMobile": "01713066447 01795709505",
     "chamberOffNotice": "",
     "bhaban": "bld-2",
+    "room": "303",
+    "lift": "Lift 2",
+    "serialPhone": "01710070691",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "11:00",
+        "end": "13:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PED",
+    "shift": "Morning & Evening",
+    "nameEn": "Asst. Prof. Dr. Rubana Mahjabin (Asha)",
+    "nameBn": "সহকারী অধ্যাপক ডা. রুবানা মাহজাবিন (আশা)",
+    "specialtyEn": "Child/Paediatrics",
+    "degrees": "MBBS, MD (Paediatrics), Assistant Professor, Dept. of Paediatrics. Neonate & Child Specialist.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "500 =",
+    "followUpVisit": "300 = For 7 Days",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01717712913",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
     "room": "203",
     "lift": "Lift 1",
     "serialPhone": "09610910651",
@@ -2062,75 +1386,18 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     "slots": [
       {
         "days": [
-          1,
-          3
-        ],
-        "start": "21:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. Md. GKM Shahiduzzaman",
-    "nameBn": "অধ্যাপক ডা. মো. জি.কে.এম শহীদুজ্জামান",
-    "specialtyEn": "Internal Medicine",
-    "degrees": "MBBS (Dhaka), FCPS (Medicine), FACP (USA), Professor & Head, Dept. of Medicine. Medicine Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 =",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "T 215",
-    "doctorMobile": "01711841899",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "309",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
           6,
           0,
           1,
           2,
-          3
+          3,
+          4
         ],
         "start": "09:00",
-        "end": "14:00",
+        "end": "13:00",
         "labelBn": "সকাল শিফট",
         "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Morning & Evening",
-    "nameEn": "Assoc. Prof. Dr. Md. Monoarul Alam",
-    "nameBn": "সহযোগী অধ্যাপক ডা. মো. মনোয়ারুল আলম",
-    "specialtyEn": "Internal Medicine & Critical Care Medicine",
-    "degrees": "MBBS, FCPS (Medicine), MACP (USA), Special Trained in Rheumatology. Associate Professor, Dept. of Medicine. Medicine & Critical Care Medicine Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "M - 700 = E - 800 =",
-    "followUpVisit": "500 = For 30 Days",
-    "reportVisit": "300 = For 7 Days",
-    "roomExt": "212",
-    "attnExt": "T 218",
-    "doctorMobile": "01722091242",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "319",
-    "lift": "Lift 2",
-    "serialPhone": "01780147246",
-    "notesEn": "Alternate Serial: 01575428859",
-    "notesBn": "বিকল্প সিরিয়াল নম্বর: 01575428859",
-    "slots": [
+      },
       {
         "days": [
           6,
@@ -2140,20 +1407,7 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
           3,
           4
         ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          4
-        ],
-        "start": "19:00",
+        "start": "19:30",
         "end": "21:00",
         "labelBn": "সন্ধ্যা / বিকাল শিফট",
         "labelEn": "Evening Shift"
@@ -2161,499 +1415,19 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     ]
   },
   {
-    "deptCode": "MED",
+    "deptCode": "PED",
     "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Atiya Ferdous",
-    "nameBn": "সহকারী অধ্যাপক ডা. আতিয়া ফেরদৌস",
-    "specialtyEn": "Medicine",
-    "degrees": "MBBS, FCPS (Medicine), Assistant Professor, Department of Medicine",
+    "nameEn": "Asst. Prof. Dr. Shamiha Seraj",
+    "nameBn": "সহকারী অধ্যাপক ডা. শামিহা সিরাজ",
+    "specialtyEn": "Child/Paediatrics",
+    "degrees": "MBBS, FCPS (Paediatrics), Assistant Professor, Dept. of Paediatrics. Neonate & Child Specialist.",
     "workPlace": "DCIMCH",
-    "freshVisit": "M - 500 = E - 600 =",
-    "followUpVisit": "300 =",
-    "reportVisit": "Free with in (3 days)",
-    "roomExt": "",
-    "attnExt": "T218",
-    "doctorMobile": "01734475781",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "312",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "18:30",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Morning & Evening",
-    "nameEn": "Assoc. Prof. Dr. M. Osman Gani",
-    "nameBn": "সহযোগী অধ্যাপক ডা. এম. ওসমান গণি",
-    "specialtyEn": "Internal Medicine Rheumatology, Diabetes & Allergy",
-    "degrees": "MBBS, MRCGP (INT), MRCP (UK), Member, Royal College of Physicians (London,UK). Associate Professor, Dept. of Medicine. Specially Experienced in Diabetes, Rheumatology & Allergy.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "M - 600 = E - 1000 =",
-    "followUpVisit": "Free For 7 Days",
-    "reportVisit": "Free For 7 Days",
-    "roomExt": "189",
-    "attnExt": "T 219",
-    "doctorMobile": "01611000867",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "304",
-    "lift": "Lift 2",
-    "serialPhone": "01781718889",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Evening",
-    "nameEn": "Prof. Dr. Meherunnesa",
-    "nameBn": "অধ্যাপক ডা. মেহেরুন্নেসা",
-    "specialtyEn": "Internal Medicine",
-    "degrees": "MBBS, FCPS (Medicine), MACP (USA). Professor, Dept. of Medicine. Experienced in Fever, DM, Asthma, Allergy, HTN, Hypothyroidism, & Other Complicated Diseases.",
-    "workPlace": "Ad-Din (Jossor)",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 30 Days",
-    "reportVisit": "500 = For 7 Days",
-    "roomExt": "640",
-    "attnExt": "T 218",
-    "doctorMobile": "01726503568",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "320",
-    "lift": "Lift 2",
-    "serialPhone": "01989190495",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          2,
-          3,
-          4
-        ],
-        "start": "21:00",
-        "end": "22:00",
-        "labelBn": "রাত শিফট",
-        "labelEn": "Evening Shift"
-      },
-      {
-        "days": [
-          5
-        ],
-        "start": "20:00",
-        "end": "21:00",
-        "labelBn": "শুক্রবার রাত শিফট",
-        "labelEn": "Friday Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Morning & Evening",
-    "nameEn": "Assoc. Prof. Dr. A. E. Md. Muhiuddin Osmani",
-    "nameBn": "সহযোগী অধ্যাপক ডা. এ. ই. মো. মহিউদ্দিন ওসমানী",
-    "specialtyEn": "Internal Medicine & Rheumatology",
-    "degrees": "MBBS, FCPS (Medicine), PGT (Thailand). Associate Professor, Dept. of Medicine. Medicine & Rheumatology Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "",
+    "freshVisit": "M= 500 = E= 600 =",
+    "followUpVisit": "200 = For 7 Days",
     "reportVisit": "300 =",
-    "roomExt": "",
+    "roomExt": "202",
     "attnExt": "T 219",
-    "doctorMobile": "01517262640",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "301 / 308",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "On Call available",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
-    "slots": [
-      {
-        "days": [
-          5
-        ],
-        "start": "09:00",
-        "end": "11:00",
-        "bhaban": "bld-1",
-        "room": "301",
-        "lift": "Lift 2",
-        "labelBn": "শুক্রবার সকাল (রুম ৩০১)",
-        "labelEn": "Friday Morning (Room 301)"
-      },
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "bhaban": "bld-1",
-        "room": "308",
-        "lift": "Lift 2",
-        "labelBn": "সন্ধ্যা শিফট (অন কল, রুম ৩০৮)",
-        "labelEn": "Evening Shift (On Call, Rm 308)"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Mostofa Kamal Chowdhury Adil",
-    "nameBn": "সহযোগী অধ্যাপক ডা. মোস্তফা কামাল চৌধুরী আদিল",
-    "specialtyEn": "Internal Medicine & Endocrinology",
-    "degrees": "MBBS (DMC), FCPS (Medicine), MCPS (Medicine), Member of, ACP & Trained in Advance Endocrinology. Associate Professor, Dept. of Medicine. Medicine & Palliative Care Specialist. Experienced in Diabetes, Thyroid & Hormone Diseases.",
-    "workPlace": "BSMMU",
-    "freshVisit": "1000 =",
-    "followUpVisit": "7 Days 300 = Report For 500 = 30 Days",
-    "reportVisit": "300 =",
-    "roomExt": "207",
-    "attnExt": "T 219",
-    "doctorMobile": "01711125938",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "303",
-    "lift": "Lift 2",
-    "serialPhone": "01346751510",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          2,
-          3
-        ],
-        "start": "20:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Sonia Saif",
-    "nameBn": "সহকারী অধ্যাপক ডা. সোনিয়া সাইফ",
-    "specialtyEn": "Internal Medicine",
-    "degrees": "MBBS, MD (Medicine)",
-    "workPlace": "DCIMCH",
-    "freshVisit": "500 =",
-    "followUpVisit": "R_300 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "217",
-    "attnExt": "T 219",
-    "doctorMobile": "01604184841",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "301",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          2,
-          5
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Evening",
-    "nameEn": "Dr. Rafath Latif",
-    "nameBn": "ডা. রাফাত লতিফ",
-    "specialtyEn": "Internal Medicine & Critical Care Medicine",
-    "degrees": "MBBS (DMC), DTCD, FCCP(USA), Consultant, Dept. of Critical Care Medicine. Medicine & Critical Care Medicine Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "600 =",
-    "followUpVisit": "300 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "217",
-    "attnExt": "T 219",
-    "doctorMobile": "01674496357 01819282324",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "309",
-    "lift": "Lift 2",
-    "serialPhone": "01784994816",
-    "notesEn": "Alternate Serial: 01989331572",
-    "notesBn": "বিকল্প সিরিয়াল নম্বর: 01989331572",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "20:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Evening",
-    "nameEn": "Dr. Sharmind Meher",
-    "nameBn": "ডা. শারমিন্দ মেহের",
-    "specialtyEn": "Medicine",
-    "degrees": "MBBS (Dhaka), BCS (Health), MRCP(UK), Member, Royal College of Physicians-London, Medicine Specialist.",
-    "workPlace": "Kuwait Bangladesh Friendship Government Hospital, Dhaka",
-    "freshVisit": "600 =",
-    "followUpVisit": "",
-    "reportVisit": "Report - Free. (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "*6258",
-    "doctorMobile": "01715769629",
-    "chamberOffNotice": "",
-    "bhaban": "bld-2",
-    "room": "206",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          1,
-          3,
-          4
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Tahsin Salam",
-    "nameBn": "সহকারী অধ্যাপক ডা. তাহসিন সালাম",
-    "specialtyEn": "Internal Medicine & CCM",
-    "degrees": "MBBS, FCPS (Medicine), MACP (USA), FICM (India), CCD ( BIRDEM), Assistant Professor, Dept. of Medicine. Medicine & Critical Care Medicine Specialist.",
-    "workPlace": "Ibn Sina",
-    "freshVisit": "1000 =",
-    "followUpVisit": "1000 = After 30 Days",
-    "reportVisit": "400 = 500 = (Within 15 30 Days)",
-    "roomExt": "",
-    "attnExt": "232 / *6258",
-    "doctorMobile": "01715319056",
-    "chamberOffNotice": "",
-    "bhaban": "bld-2",
-    "room": "206",
-    "lift": "Lift -1",
-    "serialPhone": "01306779347",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          4
-        ],
-        "start": "18:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      },
-      {
-        "days": [
-          5
-        ],
-        "start": "10:00",
-        "end": "12:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "MED",
-    "shift": "Evening",
-    "nameEn": "Dr. Maynul Islam",
-    "nameBn": "ডা. মইনুল ইসলাম",
-    "specialtyEn": "Medicine",
-    "degrees": "MBBS, BCS (Health), FCPS (Medicine), Fellowship in Clinical Cardiology (NICVD), Consultant. Dept. of Medicine.",
-    "workPlace": "(NICVD)",
-    "freshVisit": "600 =",
-    "followUpVisit": "400 = After 1 Month",
-    "reportVisit": "Free (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "*6319 / T 218",
-    "doctorMobile": "01712057084",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "205 / 320",
-    "lift": "Lift -1 / Lift -2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          5
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PHYS",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. AKM Asad-Ud-Doza",
-    "nameBn": "সহকারী অধ্যাপক ডা. এ.কে.এম আসাদ-উদ-দোজা",
-    "specialtyEn": "Physical Medicine",
-    "degrees": "MBBS, FCPS (Physical Medicine) ,, Assistant Professor, Dept. of Physical Medicine",
-    "workPlace": "BIRDEM General Hospital",
-    "freshVisit": "800 =",
-    "followUpVisit": "300 = For 14 days",
-    "reportVisit": "300 =",
-    "roomExt": "708",
-    "attnExt": "T 218",
-    "doctorMobile": "01919431376",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "316",
-    "lift": "Lift 2",
-    "serialPhone": "01755345825",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "20:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PHYS",
-    "shift": "Evening",
-    "nameEn": "Dr. A.B.M. Mehedi",
-    "nameBn": "ডা. এ.বি.এম. মেহেদী",
-    "specialtyEn": "Physical Medicine",
-    "degrees": "MBBS, BCS (Health), FCPS (Physical Medicine),, Consultant. Dept. of Physical Medicine",
-    "workPlace": "NITOR",
-    "freshVisit": "600 =",
-    "followUpVisit": "400 - (Within 30 Days)",
-    "reportVisit": "200 - (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01956712447",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "204",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          4
-        ],
-        "start": "20:30",
-        "end": "21:30",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PHYS",
-    "shift": "Evening",
-    "nameEn": "Dr. Taposh Kumar Ghosh",
-    "nameBn": "ডা. তাপস কুমার ঘোষ",
-    "specialtyEn": "Physical Medicine Specialist",
-    "degrees": "MBBS, BCS (Health), MACP, FCPS (Physical Medicine Specialist ), Consultant. Dept. of Physical Medicine",
-    "workPlace": "DMCH",
-    "freshVisit": "800 =",
-    "followUpVisit": "Within 3 days Free After 4 days) Visit: 600",
-    "reportVisit": "After 4 days) Visit: 600 -",
-    "roomExt": "",
-    "attnExt": "T 219",
-    "doctorMobile": "01865473712",
+    "doctorMobile": "01711102113",
     "chamberOffNotice": "",
     "bhaban": "bld-1",
     "room": "302",
@@ -2668,267 +1442,6 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
           0,
           1,
           2,
-          3
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PHYS",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Chandra Shekhar Karmakar",
-    "nameBn": "সহকারী অধ্যাপক ডা. চন্দ্র শেখর কর্মকার",
-    "specialtyEn": "Internal Medicine & Rheumatology",
-    "degrees": "MBBS",
-    "workPlace": "PG",
-    "freshVisit": "800 =",
-    "followUpVisit": "500 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "214",
-    "attnExt": "8222",
-    "doctorMobile": "01718429680",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "204",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          2,
-          4
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "NEPH",
-    "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Arif Anwar",
-    "nameBn": "সহকারী অধ্যাপক ডা. আরিফ আনোয়ার",
-    "specialtyEn": "Nephrology /Kidney Medicine",
-    "degrees": "MBBS, MD (Nephrology), CCD (BIRDEM), Assistant Professor, Dept. of Nephrology. BMDC Reg: A-55355",
-    "workPlace": "DCIMCH",
-    "freshVisit": "500 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "8111",
-    "doctorMobile": "01756801242",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "204",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "19:30",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "NEPH",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Ariful Islam Mujumder",
-    "nameBn": "সহকারী অধ্যাপক ডা. আরিফুল ইসলাম মজুমদার",
-    "specialtyEn": "Nephrology /Kidney Medicine",
-    "degrees": "MBBS, BCS (Health), MD (Nephrology). Assistant Professor, Dept of Nephrology. Medicine & Kidney Diseases Specialist.",
-    "workPlace": "NIKDU",
-    "freshVisit": "1000 =",
-    "followUpVisit": "300 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "507",
-    "attnExt": "T 218",
-    "doctorMobile": "01715596507",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "320",
-    "lift": "Lift 2",
-    "serialPhone": "01409137419",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "NEPH",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Salauddin Feroz",
-    "nameBn": "সহকারী অধ্যাপক ডা. সালাউদ্দিন ফিরোজ",
-    "specialtyEn": "Nephrology /Kidney Medicine",
-    "degrees": "MBBS, BCS (Health), MD (Nephrology).Assistant Professor, Dept. of Nephrology, Member International Society of Nephrology. Medicine, Kidney Diseases & Hypertension Specialist.",
-    "workPlace": "NIKDU",
-    "freshVisit": "600 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "507",
-    "attnExt": "T 218",
-    "doctorMobile": "01819273706",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "320",
-    "lift": "Lift 2",
-    "serialPhone": "01409137419",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "NEPH",
-    "shift": "Evening",
-    "nameEn": "Dr. Md. Saiful Ahammad Sarker",
-    "nameBn": "ডা. মো. সাইফুল আহাম্মদ সরকার",
-    "specialtyEn": "Nephrology /Kidney Medicine",
-    "degrees": "MBBS, BCS (Health), CCD (BIRDEM), MD (Nephrology), (PG Hospital),, Consultant, Dept. of Nephrology",
-    "workPlace": "NIKDU",
-    "freshVisit": "600 =",
-    "followUpVisit": "400 -(Old pt) After 1Month",
-    "reportVisit": "200 (Within 7 days)",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "01922789648",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "312",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "NEPH",
-    "shift": "Evening",
-    "nameEn": "Dr. Golam Faisal",
-    "nameBn": "ডা. গোলাম ফয়সাল",
-    "specialtyEn": "Nephrology /Kidney",
-    "degrees": "MBBS, MD (Nephrology). Consultant, Dept. of Nephrology",
-    "workPlace": "DCIMCH",
-    "freshVisit": "700 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "01910543182",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "—",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          1,
-          4,
-          5
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "NEUR",
-    "shift": "Morning & Evening",
-    "nameEn": "Assoc. Prof. Dr. S.M Monowar Hossain",
-    "nameBn": "সহযোগী অধ্যাপক ডা. এস.এম মনোয়ার হোসেন",
-    "specialtyEn": "Neurology & Medicine",
-    "degrees": "MBBS, MD (Neurology), Associate Professor, Dept. of Neurology, Higher training in Stroke and Interventional Neurology, Neuromedicine & Medicine Specialist. BMDC Reg: A*41156",
-    "workPlace": "DCIMCH",
-    "freshVisit": "600 =",
-    "followUpVisit": "200 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "216",
-    "attnExt": "8221",
-    "doctorMobile": "01755683452",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "206",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
           3,
           4
         ],
@@ -2941,39 +1454,76 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         "days": [
           6,
           0,
+          2,
+          3,
+          4
+        ],
+        "start": "19:30",
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PED",
+    "shift": "Evening",
+    "nameEn": "Prof. Dr. Helena Begum",
+    "nameBn": "অধ্যাপক ডা. হেলেনা বেগম",
+    "specialtyEn": "Child/Paediatrics",
+    "degrees": "MBBS, FCPS (Paediatrics), Fellow Haematology (India, USA). Professor & Head, Dept. of Paediatrics. Neonate & Child Specialist.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "300 = For 7 Days",
+    "reportVisit": "500 =",
+    "roomExt": "203",
+    "attnExt": "T 219",
+    "doctorMobile": "01711244030",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "305",
+    "lift": "Lift 2",
+    "serialPhone": "01707956311",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
           1,
           2,
           3,
           4
         ],
-        "start": "16:30",
-        "end": "18:30",
-        "labelBn": "বিকাল শিফট (৪:৩০–৬:৩০)",
-        "labelEn": "Evening Shift (4:30-6:30pm)"
+        "start": "15:00",
+        "end": "18:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
       }
     ]
   },
   {
-    "deptCode": "NEUR",
+    "deptCode": "PED",
     "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Md. Merazul Islam Sheikh (Meraz)",
-    "nameBn": "সহকারী অধ্যাপক ডা. মো. মেরাজুল ইসলাম শেখ (মেরাজ)",
-    "specialtyEn": "Neurology & Medicine",
-    "degrees": "MBBS, BCS (Health), FCPS (Medicine), FCPS (Neurology). Assistant Professor, Dept. of Neurology, Neuromedicine & Medicine Specialist.",
-    "workPlace": "NINSH",
+    "nameEn": "Prof. Dr. Abu Tayab",
+    "nameBn": "অধ্যাপক ডা. আবু তৈয়ব",
+    "specialtyEn": "Child/Paediatrics",
+    "degrees": "MBBS, DCH, MD (Paediatrics), Professor, Dept. of Paediatric Medicine. Neonate & Child Diseases Specialist",
+    "workPlace": "Dhaka Shisu Hospital",
     "freshVisit": "1000 =",
-    "followUpVisit": "700 = For 1 month",
-    "reportVisit": "300 =For 7 Days",
-    "roomExt": "216",
+    "followUpVisit": "300 = For 30 Days",
+    "reportVisit": "",
+    "roomExt": "",
     "attnExt": "*6319",
-    "doctorMobile": "01716034806",
+    "doctorMobile": "01714305833",
     "chamberOffNotice": "",
     "bhaban": "bld-3",
-    "room": "206",
+    "room": "210",
     "lift": "Lift 1",
     "serialPhone": "09610910651",
-    "notesEn": "Info Desk: 01611088375",
-    "notesBn": "তথ্যের জন্য: 01611088375",
+    "notesEn": "",
+    "notesBn": "",
     "slots": [
       {
         "days": [
@@ -2989,23 +1539,274 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     ]
   },
   {
-    "deptCode": "NEUR",
-    "shift": "Evening",
-    "nameEn": "Dr. Md. Ashrafuzzaman Khan",
-    "nameBn": "ডা. মো. আশরাফুজ্জামান খান",
-    "specialtyEn": "Neurology",
-    "degrees": "MBBS, MD (Neurology). Consultant. Dept. of Neurology, Neuromedicine Specialist.",
-    "workPlace": "NINSH",
+    "deptCode": "PED",
+    "shift": "Morning",
+    "nameEn": "Prof. Dr. Mirza Md. Ziaul Islam",
+    "nameBn": "অধ্যাপক ডা. মির্জা মো. জিয়াউল ইসলাম",
+    "specialtyEn": "Neonate & Child Specialist.",
+    "degrees": "MBBS, MD (Paediatrics), Professor, Head of Dept. Paediatric Medicine. Neonate & Child Specialist",
+    "workPlace": "Dhaka Shisu Hospital",
     "freshVisit": "1000 =",
-    "followUpVisit": "600 = For 1 month",
-    "reportVisit": "400 =For 7 Days",
+    "followUpVisit": "600 - (Within 30 Days)",
+    "reportVisit": "Free (Within 7 Days)",
     "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01914684088",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
+    "attnExt": "232",
+    "doctorMobile": "01711178841",
+    "chamberOffNotice": "স্যার নিয়মিত আসেনা, পেশেন্ট কে বলা  যাবেনা. স্যার এর সাথে কথা বলে সিরিয়াল নিতে হবে",
+    "bhaban": "bld-2",
     "room": "206",
     "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "On Call available · Contact Sumaiya (Ext. 232) & talk to doctor before taking serial",
+    "notesBn": "অন কল (On Call) সুবিধা রয়েছে · সুমাইয়া (এক্সটেনশন ২৩২) ও স্যারের সাথে কথা বলে সিরিয়াল নিতে হবে",
+    "slots": [
+      {
+        "days": [
+          6,
+          1,
+          3
+        ],
+        "start": "14:00",
+        "end": "16:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PED",
+    "shift": "Morning",
+    "nameEn": "Assoc. Prof. Dr. Shayla Imam Kanta",
+    "nameBn": "সহযোগী অধ্যাপক ডা. শায়লা ইমাম কান্তা",
+    "specialtyEn": "Paediatrics & Neonatology & Neurology",
+    "degrees": "MBBS, MCPS, MD (Paediatrics), Associate Professor, Dept. of Paediatric Neuroscience & Child Development Center, Child Specialist",
+    "workPlace": "Dhaka Shisu Hospital",
+    "freshVisit": "1200 =",
+    "followUpVisit": "300 = For 30 Days",
+    "reportVisit": "",
+    "roomExt": "215",
+    "attnExt": "*6319",
+    "doctorMobile": "01712160876",
+    "chamberOffNotice": "10/12/26 To 18/12/26 Chamber OFF 19/12/26 Continue Chamber Open",
+    "bhaban": "bld-3",
+    "room": "205",
+    "lift": "Lift 1",
+    "serialPhone": "01409967354",
+    "notesEn": "",
+    "notesBn": "",
+    "leaveSpec": {
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-18",
+      "isIndefinite": false,
+      "reasonBn": "১০/১২/২৬ থেকে ১৮/১২/২৬ পর্যন্ত চেম্বার বন্ধ · ১৯/১২/২৬ থেকে নিয়মিত চলবে।",
+      "reasonEn": "Chamber OFF 10/12/26 to 18/12/26 · Reopens 19/12/26."
+    },
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          2,
+          3
+        ],
+        "start": "14:00",
+        "end": "16:00",
+        "labelBn": "বিকাল শিফট (সোম ও বৃহঃ বন্ধ)",
+        "labelEn": "Evening Shift (Mon & Thu Off)"
+      }
+    ]
+  },
+  {
+    "deptCode": "PED",
+    "shift": "Morning",
+    "nameEn": "Asst. Prof. Dr. Tania Ferdous",
+    "nameBn": "সহকারী অধ্যাপক ডা. তানিয়া ফেরদৌস",
+    "specialtyEn": "Child/Paediatrics",
+    "degrees": "MBBS, FCPS (Paediatrics), Assistant Professor, Dept. of Paediatric, Child Specialist.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "700 =",
+    "followUpVisit": "",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "T 219",
+    "doctorMobile": "01711451879",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "302",
+    "lift": "Lift 2",
+    "serialPhone": "10651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          5
+        ],
+        "start": "09:00",
+        "end": "11:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PED",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Md. Atikur Rahman",
+    "nameBn": "সহকারী অধ্যাপক ডা. মো. আতিকুর রহমান",
+    "specialtyEn": "Child/Paediatrics",
+    "degrees": "MBBS (Dhaka), CCD (BIRDEM), DCH (Child) – BSMMU (PG Hospital), Newborn & Child Disease Specialist. Assistant Professor – Department of Pediatrics",
+    "workPlace": "IMCH",
+    "freshVisit": "600 =",
+    "followUpVisit": "400 -(Old pt) After 3 Month",
+    "reportVisit": "Free (Within 3 days)",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "01716505143 01616505143",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "302 / 313",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "19:00",
+        "end": "23:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      },
+      {
+        "days": [
+          5
+        ],
+        "start": "18:00",
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "GAST",
+    "shift": "Morning & Evening",
+    "nameEn": "Assoc. Prof. Dr. Abdullah Al Yeusuf",
+    "nameBn": "সহযোগী অধ্যাপক ডা. আব্দুল্লাহ আল ইউসুফ",
+    "specialtyEn": "Gastroenterology & Hepatology",
+    "degrees": "MBBS, MD (Hepatology) (Gastroliver), P.G.T-Medicine (BSMMU), Member of APASL (India). Associate Professor, Dept. of Hepatology & Gastroenterology. Gastrointestinal, Liver & Pancreatic Disease Specialist.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "M - 500 = E - 800 =",
+    "followUpVisit": "M - 200 = E - 400 =",
+    "reportVisit": "M- 200 = E- 400 = 7 days",
+    "roomExt": "",
+    "attnExt": "*6225",
+    "doctorMobile": "01983683036 01736769608",
+    "chamberOffNotice": "",
+    "bhaban": "bld-2",
+    "room": "302",
+    "lift": "Lift 2",
+    "serialPhone": "01728880645",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "11:00",
+        "end": "14:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6,
+          1,
+          4
+        ],
+        "start": "17:00",
+        "end": "19:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "GAST",
+    "shift": "Evening",
+    "nameEn": "Prof. Dr. Jamshed Alam Khan",
+    "nameBn": "অধ্যাপক ডা. জামশেদ আলম খান",
+    "specialtyEn": "Gastroenterology , Hepatology & Medicine Specialist",
+    "degrees": "MBBS, MCPS,FRCS,MACG,MD(Hepatology), Liver,Gastro & Medicine Specialist",
+    "workPlace": "DCIMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "800 = After 1 Month",
+    "reportVisit": "Report 500 = Within 7 days",
+    "roomExt": "",
+    "attnExt": "T 219",
+    "doctorMobile": "",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "305",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          3,
+          4
+        ],
+        "start": "21:00",
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      },
+      {
+        "days": [
+          5
+        ],
+        "start": "20:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "GAST",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Narwana Khaleque",
+    "nameBn": "সহকারী অধ্যাপক ডা. নারওয়ানা খালেক",
+    "specialtyEn": "Hepatology",
+    "degrees": "MBBS (CMC), BCS (Health), MD (Hepatology) , Ex (PG Hospital), Assistant Professor Dept. of Hepatology. Liver and Digestive System Specialist. NGIH Hospital Dhaka. BMDC Reg. No. A- 40004",
+    "workPlace": "National Gastroliver Institute & Hospital Dhaka",
+    "freshVisit": "800 =",
+    "followUpVisit": "",
+    "reportVisit": "300 =",
+    "roomExt": "",
+    "attnExt": "T 215",
+    "doctorMobile": "01727565095",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "309",
+    "lift": "Lift 2",
     "serialPhone": "09610910651",
     "notesEn": "",
     "notesBn": "",
@@ -3024,306 +1825,24 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     ]
   },
   {
-    "deptCode": "NSUR",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Mokhlesur Rahman Mukul",
-    "nameBn": "সহযোগী অধ্যাপক ডা. মোখলেছুর রহমান মুকুল",
-    "specialtyEn": "Neuro Surgery",
-    "degrees": "MBBS, MS, Neurosurjon.",
-    "workPlace": "NINSH",
-    "freshVisit": "800 =",
-    "followUpVisit": "200 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "8222",
-    "doctorMobile": "01819126262",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "—",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "On Call available",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
-    "slots": []
-  },
-  {
-    "deptCode": "NSUR",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Md. Arif Reza",
-    "nameBn": "সহকারী অধ্যাপক ডা. মো. আরিফ রেজা",
-    "specialtyEn": "Neuro Surgery",
-    "degrees": "MBBS, BCS, MS (Neurosurgery)",
-    "workPlace": "DCIMCH",
-    "freshVisit": "—",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "8222",
-    "doctorMobile": "01711737167",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "—",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "On Call available",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
-    "slots": []
-  },
-  {
-    "deptCode": "NSUR",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Md. Rashidul hasan",
-    "nameBn": "সহকারী অধ্যাপক ডা. মো. রাশিদুল হাসান",
-    "specialtyEn": "Neuro Surgery Brain & spine surgon",
-    "degrees": "MBBS, MS(Neurosurgon), Fellowship in Anterior Skull Base, WSBF, Bengaluru, India. Assistant Professor, Dept. of Neurosurgery, Specialist in Brain & Spine Surgeon. BMDC Reg: A-35496",
-    "workPlace": "DMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "600 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01718202878",
-    "chamberOffNotice": "রোগী কল করলে সরাসরি ডাক্তারে নম্বর দিয়ে দিতে হবে। ডাক্তারের সাথে যোগাযোগ করে রোগী আসবে",
-    "bhaban": "bld-3",
-    "room": "204",
-    "lift": "Lift 1",
-    "serialPhone": "01718202878",
-    "notesEn": "Give doctor direct mobile number to caller",
-    "notesBn": "রোগী কল করলে সরাসরি ডাক্তারের মোবাইল নম্বর দিতে হবে",
-    "slots": [
-      {
-        "days": [
-          0,
-          2
-        ],
-        "start": "17:00",
-        "end": "18:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ONC",
-    "shift": "Evening",
-    "nameEn": "Prof. Dr. M Sofiul Alam",
-    "nameBn": "অধ্যাপক ডা. এম সফিউল আলম",
-    "specialtyEn": "Oncology",
-    "degrees": "MBBS, DMRT",
-    "workPlace": "MMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01714821757 01719311676",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "207",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "On Call available",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
-    "slots": [
-      {
-        "days": [
-          4,
-          5,
-          6
-        ],
-        "start": "18:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ONC",
-    "shift": "Evening",
-    "nameEn": "Dr. Md. Ashraful Alam",
-    "nameBn": "ডা. মো. আশরাফুল আলম",
-    "specialtyEn": "Oncology",
-    "degrees": "MBBS, BCS (Health), MD (Oncology),, Consultant, Dept. of Clinical Oncologist",
-    "workPlace": "IDH, Mohakhali, Dhaka.",
-    "freshVisit": "700 =",
-    "followUpVisit": "After 7 days visit- 700 -",
-    "reportVisit": "Report - Free (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "01771290821",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "317",
-    "lift": "Lift 2",
-    "serialPhone": "01913342823",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "ONC",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Ashrafur Rahman",
-    "nameBn": "সহকারী অধ্যাপক ডা. আশরাফুর রহমান",
-    "specialtyEn": "Surgical Oncologist",
-    "degrees": "Surgical Oncologist, FCPS (Surgery), MS(Surgical Oncology), Assistant Professor Dept. of Surgical Oncologist",
-    "workPlace": "NICRH",
-    "freshVisit": "800 =",
-    "followUpVisit": "Old Pt.- 500 = (Within 30 Days)",
-    "reportVisit": "Report - 500 = (Within 15 Days)",
-    "roomExt": "204",
-    "attnExt": "*6319",
-    "doctorMobile": "01716048789",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "204",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "EYE",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. Md. Musharaf Hossain",
-    "nameBn": "অধ্যাপক ডা. মো. মোশাররফ হোসেন",
-    "specialtyEn": "Eye- Glaucoma & Phaco Surgeon",
-    "degrees": "MBBS, FCPS (Ophthamology), MS (Ophthamology), Glaucoma Fellow, Trained in Phaco. Professor & Head of Dept. Ophthalmology. Glaucoma, Childhood Glaucoma & Phaco Surgeon.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "200 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "151",
-    "attnExt": "T 219",
-    "doctorMobile": "01819276805",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "308",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "EYE",
+    "deptCode": "ENDO",
     "shift": "Morning & Evening",
-    "nameEn": "Prof. Dr. Utpal Kumar Kundu",
-    "nameBn": "অধ্যাপক ডা. উৎপল কুমার কুণ্ডু",
-    "specialtyEn": "Eye- Glaucoma & Phaco Surgeon",
-    "degrees": "DO, MCPS (Ophthalmology) MS (Ophthalmology) Professor & Head, Dept of Ophthalmology.",
+    "nameEn": "Assoc. Prof. Dr. Sazia Afrin Eva",
+    "nameBn": "সহযোগী অধ্যাপক ডা. সাজিয়া আফরিন ইভা",
+    "specialtyEn": "Endocrinology & Diabetology",
+    "degrees": "MBBS, MD (Endrocrinology), Associate Professor, Dept. of Endocrinology, Diabetes, Thyroid & Hormone Specialist. BMDC Reg: A-62901",
     "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "Free (For 7 days) within 1 Month 800",
-    "reportVisit": "Free (within 7 days) After 7 days 600",
-    "roomExt": "",
-    "attnExt": "T 219",
-    "doctorMobile": "01717225687",
+    "freshVisit": "Morning 500 = Evening 700 =",
+    "followUpVisit": "300 = For 30 days",
+    "reportVisit": "",
+    "roomExt": "708",
+    "attnExt": "*6319",
+    "doctorMobile": "01674751360",
     "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "308",
-    "lift": "Lift 2",
+    "bhaban": "bld-3",
+    "room": "202",
+    "lift": "Lift 1",
     "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "08:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          0
-        ],
-        "start": "20:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা (শনি ও রবি)",
-        "labelEn": "Evening (Sat & Sun)"
-      },
-      {
-        "days": [
-          2,
-          3,
-          4
-        ],
-        "start": "15:30",
-        "end": "16:30",
-        "labelBn": "বিকাল (মঙ্গল–বৃহঃ)",
-        "labelEn": "Afternoon (Tue–Thu)"
-      }
-    ]
-  },
-  {
-    "deptCode": "ORTH",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. S.M Idris Ali",
-    "nameBn": "অধ্যাপক ডা. এস.এম ইদ্রিস আলী",
-    "specialtyEn": "Orthopedics Surgery",
-    "degrees": "MBBS, MS (Ortho Surgery), FRCS (Glasgow), UK, FACS (USA), MMEd (BSMMU), Training in Joint Replacement Surgery (Japan), Professor & Head, Dept. of Orthopedics. Bone, Joint & Spine Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "300 = For 30 Days",
-    "reportVisit": "200 = For 7 Days",
-    "roomExt": "217",
-    "attnExt": "T 219",
-    "doctorMobile": "01711155034",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "307",
-    "lift": "Lift 2",
-    "serialPhone": "01731093879",
     "notesEn": "",
     "notesBn": "",
     "slots": [
@@ -3340,6 +1859,337 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         "end": "13:00",
         "labelBn": "সকাল শিফট",
         "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6,
+          1,
+          3
+        ],
+        "start": "19:30",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "ENDO",
+    "shift": "Morning & Evening",
+    "nameEn": "Asst. Prof. Dr. Ruchita Aman",
+    "nameBn": "সহকারী অধ্যাপক ডা. রুচিতা আমান",
+    "specialtyEn": "Endocrinology & Diabetology",
+    "degrees": "MBBS (SSMC), FCPS., Assistant Professor, Dept. of, (Endocrinology & Metabolism), Advanced Training in Endocrinology, (Manchester, UK & Singapore)",
+    "workPlace": "DCIMCH",
+    "freshVisit": "Morning 500 = Evening 700 =",
+    "followUpVisit": "700 = For 30 days",
+    "reportVisit": "Free For 7 Days",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "01730261392",
+    "chamberOffNotice": "অসুস্থতার জন্য অনিদিষ্টকালের জন্য চেম্বার বন্ধ",
+    "bhaban": "bld-1",
+    "room": "318",
+    "lift": "Lift 2",
+    "serialPhone": "10651",
+    "notesEn": "",
+    "notesBn": "",
+    "leaveSpec": {
+      "startDate": "2026-12-01",
+      "endDate": "2028-12-31",
+      "isIndefinite": true,
+      "reasonBn": "অসুস্থতার জন্য অনির্দিষ্টকালের জন্য চেম্বার বন্ধ।",
+      "reasonEn": "Chamber closed indefinitely due to illness."
+    },
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "18:00",
+        "end": "19:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "ENDO",
+    "shift": "Evening",
+    "nameEn": "Dr. Rehnuma Tasnim",
+    "nameBn": "ডা. রেহনুমা তাসনিম",
+    "specialtyEn": "Endocrinology & Metabolism",
+    "degrees": "MBBS (DMC), BCS (Health), MD (Endocrinology & Metabolism), Consultant. Dept. of Endocrinology & Metabolism), Diabetes, Thyroid, Hormone Specialist",
+    "workPlace": "NINSH",
+    "freshVisit": "700 =",
+    "followUpVisit": "After 7 days Visit - 500 =",
+    "reportVisit": "Within 7 days Free",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "202",
+    "lift": "Lift 1",
+    "serialPhone": "10651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          0,
+          2,
+          4
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "SURG",
+    "shift": "Morning & Evening",
+    "nameEn": "Prof. Dr. A.B.M Abdul Matin",
+    "nameBn": "অধ্যাপক ডা. এ.বি.এম আব্দুল মতিন",
+    "specialtyEn": "General Surgery & Colorectal and Laparoscopy",
+    "degrees": "MBBS, FCPS (Surgery), Professor, Dept. of Surgery. General & Laparoscopic Sugeon Specialist.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "300 = For 7 Days",
+    "reportVisit": "",
+    "roomExt": "207",
+    "attnExt": "M: T 219 / E: T 218",
+    "doctorMobile": "01819221920",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "303 / 311",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "bhaban": "bld-1",
+        "room": "303",
+        "lift": "Lift 2",
+        "labelBn": "সকাল শিফট (রুম ৩০৩)",
+        "labelEn": "Morning Shift (Room 303)"
+      },
+      {
+        "days": [
+          1,
+          2
+        ],
+        "start": "16:00",
+        "end": "18:00",
+        "bhaban": "bld-1",
+        "room": "311",
+        "lift": "Lift 2",
+        "labelBn": "বিকাল শিফট (রুম ৩১১)",
+        "labelEn": "Evening Shift (Room 311)"
+      }
+    ]
+  },
+  {
+    "deptCode": "SURG",
+    "shift": "Morning & Evening",
+    "nameEn": "Assoc. Prof. Dr. Tasnim Binte Siddique",
+    "nameBn": "সহযোগী অধ্যাপক ডা. তাসনিম বিনতে সিদ্দিকী",
+    "specialtyEn": "General Surgery & Breast, Colorectal and Laparoscopy",
+    "degrees": "MBBS",
+    "workPlace": "DCIMCH",
+    "freshVisit": "700 =",
+    "followUpVisit": "300 For 7 Days",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "M- T 218 / E- 232/258",
+    "doctorMobile": "01711464336",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "315 / 210",
+    "lift": "Lift 2 / Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "bhaban": "bld-1",
+        "room": "315",
+        "lift": "Lift 2",
+        "labelBn": "সকাল শিফট (ভবন ১, রুম ৩১৫)",
+        "labelEn": "Morning Shift (Bhaban 1, Rm 315)"
+      },
+      {
+        "days": [
+          6,
+          1,
+          3
+        ],
+        "start": "18:00",
+        "end": "20:00",
+        "bhaban": "bld-2",
+        "room": "210",
+        "lift": "Lift 1",
+        "labelBn": "সন্ধ্যা শিফট (ভবন ২, রুম ২১০)",
+        "labelEn": "Evening Shift (Bhaban 2, Rm 210)"
+      }
+    ]
+  },
+  {
+    "deptCode": "SURG",
+    "shift": "Morning & Evening",
+    "nameEn": "Asst. Prof. Dr. Sadique Salehin",
+    "nameBn": "সহকারী অধ্যাপক ডা. সাদিক সালেহীন",
+    "specialtyEn": "General Surgery Laparoscopy",
+    "degrees": "MBBS, BCS (Health), FCPS (Surgery),Assistant Professor, Dept. of Surgery. Specialist in General & Laparoscopic Surgeon. BMDC No: A-49098",
+    "workPlace": "ShSMCH",
+    "freshVisit": "M- 600 = E- 600 =",
+    "followUpVisit": "Free for 7 Days",
+    "reportVisit": "",
+    "roomExt": "602",
+    "attnExt": "T 218",
+    "doctorMobile": "01752388616",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "318",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6
+        ],
+        "start": "17:00",
+        "end": "20:30",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "SURG",
+    "shift": "Evening",
+    "nameEn": "Forhad Ul Hasan",
+    "nameBn": "Forhad Ul Hasan",
+    "designationBn": "অধ্যাপক",
+    "designationEn": "Professor",
+    "specialtyEn": "General Surgery & Colorectal Surgery",
+    "degrees": "MBBS",
+    "workPlace": "Bangladesh Medical College & Hospital, Dhaka",
+    "freshVisit": "700=",
+    "followUpVisit": "",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "",
+    "doctorMobile": "",
+    "chamberOffNotice": "",
+    "bhaban": "bld-2",
+    "room": "",
+    "lift": "Lift 1",
+    "serialPhone": "01409967475",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "18:00",
+        "end": "20:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "SURG",
+    "shift": "Evening",
+    "nameEn": "Dr. A.S.M Farhad Ul Hasan",
+    "nameBn": "ডা. এ.এস.এম ফরহাদ উল হাসান",
+    "specialtyEn": "General Surgery & Breast, Colorectal and Laparoscopy",
+    "degrees": "MBBS, BCS (Health), FCPS (Surgery), MS (Surgery), Consultant, Dept. of Surgery. General & Laparoscopic Surgeon.",
+    "workPlace": "ShSMCH",
+    "freshVisit": "700 =",
+    "followUpVisit": "300 = For 7 days",
+    "reportVisit": "",
+    "roomExt": "406",
+    "attnExt": "401/200/283",
+    "doctorMobile": "01611084112 01716505270",
+    "chamberOffNotice": "",
+    "bhaban": "bld-4",
+    "room": "405",
+    "lift": "Lift 3",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          3
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
       }
     ]
   },
@@ -3621,69 +2471,24 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     ]
   },
   {
-    "deptCode": "ORTH",
-    "shift": "Evening",
-    "nameEn": "Asst. Dr. Muhammad Eusuf Harun",
-    "nameBn": "ডা. মুহাম্মদ ইউসুফ হারুন",
-    "specialtyEn": "Orthopedics Surgery",
-    "degrees": "MBBS, BCS (Health), MS (Ortho), NITOR, D-Ortho, FACS (USA), Trined in Arthroscopy-Knee & Shoulder (India), Senior Consultant, Dept. of (Ortho Surgery), Orthopedic, Truma & Arthroscopy Surgeon Specialist.",
-    "workPlace": "NITOR",
-    "freshVisit": "800 =",
-    "followUpVisit": "500 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "01815554797",
-    "chamberOffNotice": "Today 04/04/26 Morning Evening Chamber off",
-    "bhaban": "bld-1",
-    "room": "314",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "leaveSpec": {
-      "startDate": "2026-04-04",
-      "endDate": "2026-04-04",
-      "isIndefinite": false,
-      "reasonBn": "০৪/০৪/২৬ সকাল ও সন্ধ্যা চেম্বার বন্ধ ছিল।",
-      "reasonEn": "04/04/26 Morning & Evening Chamber Off."
-    },
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Morning & Evening",
-    "nameEn": "Prof. Dr. Marium Begum",
-    "nameBn": "অধ্যাপক ডা. মরিয়ম বেগম",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, DCH, MD (Paediatrics), Professor & Head, Dept. of Paediatrics. Neonate, Infant & Child Specialist",
+    "deptCode": "ENT",
+    "shift": "Morning",
+    "nameEn": "Asst. Prof. Dr. Md. Mamunur Rashid",
+    "nameBn": "সহকারী অধ্যাপক ডা. মো. মামুনুর রশিদ",
+    "specialtyEn": "ENT (Head & Neck Surgery)",
+    "degrees": "MBBS. DLO (ENT). ENT Specialist & Head-Neck Surgeon. Consultant, Dept. of ENT & Head-Neck Surgery. BMDC Reg. No: A-99544",
     "workPlace": "DCIMCH",
-    "freshVisit": "M=1000 = E= 1200 =",
-    "followUpVisit": "500 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "208",
-    "attnExt": "*6225 / 323/*6225",
-    "doctorMobile": "01713066447 01795709505",
+    "freshVisit": "500 =",
+    "followUpVisit": "",
+    "reportVisit": "Free (Within 7 Days)",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01722453555",
     "chamberOffNotice": "",
-    "bhaban": "bld-2",
-    "room": "303",
-    "lift": "Lift 2",
-    "serialPhone": "01710070691",
+    "bhaban": "bld-3",
+    "room": "201",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
     "notesEn": "",
     "notesBn": "",
     "slots": [
@@ -3694,15 +2499,293 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
           1,
           2,
           3
+        ],
+        "start": "10:00",
+        "end": "13:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "ENT",
+    "shift": "Morning & Evening",
+    "nameEn": "Asst. Prof. Dr. Md. Shafiqul Islam",
+    "nameBn": "সহকারী অধ্যাপক ডা. মো. শফিকুল ইসলাম",
+    "specialtyEn": "ENT (Head & Neck Surgery)",
+    "degrees": "MBBS, MS (DMC), (Ent & Head-Neck Surgery), Assistant Professor, Head of Dep: ENT. Ear, Nose,Throut Specialist & Head- Neck Surgeon",
+    "workPlace": "DCIMCH",
+    "freshVisit": "M- 600 = E- 1000 =",
+    "followUpVisit": "After 6 days visit- 600 -",
+    "reportVisit": "Free (Within 4 Days)",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01718340760",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "204",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "On Call available · Info Desk: 01998340760",
+    "notesBn": "অন কল (On Call) সুবিধা রয়েছে · তথ্যের জন্য: 01998340760",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "10:00",
+        "end": "13:00",
+        "labelBn": "সকাল শিফট (অন কল)",
+        "labelEn": "Morning Shift (On Call)"
+      },
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "19:00",
+        "end": "20:30",
+        "labelBn": "সন্ধ্যা শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "ENT",
+    "shift": "Evening",
+    "nameEn": "Dr. Md. Shafiqul Islam",
+    "nameBn": "ডা. মো. শফিকুল ইসলাম",
+    "specialtyEn": "ENT (Head & Neck Surgery)",
+    "degrees": "MBBS, CCD (BIRDEM), MCPS (ENT), DLO (BSMMU). Consultanat, Dept. of ENT, Specialist in ENT & Head - Neck Surgery.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "800 =",
+    "followUpVisit": "300 = For 7 days",
+    "reportVisit": "",
+    "roomExt": "607",
+    "attnExt": "*6319",
+    "doctorMobile": "01711972140",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "201",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "18:00",
+        "end": "20:30",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "DERM",
+    "shift": "Morning & Evening",
+    "nameEn": "Prof. Dr. Shahadat Hossain",
+    "nameBn": "অধ্যাপক ডা. শাহাদাত হোসেন",
+    "specialtyEn": "Skin & Dermatology",
+    "degrees": "MBBS, DDV, FCPS (Skin & Sex), FRCP (UK), MACP (USA), Laser & Dermato Surgeon (Thailand, South Korea, Italy & India). Ex-Professor, & Head, Dept. of Dermatology & Venreology. Skin, Venreal (Sex), Leprospy & Allergy Specialist.",
+    "workPlace": "ShSMCH (Ex) DCIMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "1000 = For 30 Days",
+    "reportVisit": "Free For 7 Days",
+    "roomExt": "207",
+    "attnExt": "M: T 218 / E: T 219",
+    "doctorMobile": "01819292667",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "316 / 303",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "09:00",
+        "end": "13:00",
+        "bhaban": "bld-1",
+        "room": "316",
+        "lift": "Lift 2",
+        "labelBn": "সকাল শিফট (রুম ৩১৬)",
+        "labelEn": "Morning Shift (Room 316)"
+      },
+      {
+        "days": [
+          6,
+          1
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "bhaban": "bld-1",
+        "room": "303",
+        "lift": "Lift 2",
+        "labelBn": "সন্ধ্যা শিফট (রুম ৩০৩)",
+        "labelEn": "Evening Shift (Room 303)"
+      }
+    ]
+  },
+  {
+    "deptCode": "DERM",
+    "shift": "Morning",
+    "nameEn": "Prof. Dr. Md. Shahid Ullah",
+    "nameBn": "অধ্যাপক ডা. মো. শহিদ উল্লাহ",
+    "specialtyEn": "Skin & Dermatology",
+    "degrees": "MBBS, DDV (DU), DD (Thailand) Ex. Professor. Dept. of Dermatology & Venereology.",
+    "workPlace": "(Ex) DMCH (DCIMCH)",
+    "freshVisit": "1000 =",
+    "followUpVisit": "",
+    "reportVisit": "",
+    "roomExt": "602",
+    "attnExt": "*6319",
+    "doctorMobile": "01911400388",
+    "chamberOffNotice": "রোগী কল করলে সরাসরি ডাক্তারে নম্বর দিয়ে দিতে হবে। ডাক্তারের সাথে যোগাযোগ করে রোগী আসবে",
+    "bhaban": "bld-3",
+    "room": "206",
+    "lift": "Lift 1",
+    "serialPhone": "01911400388",
+    "notesEn": "Give doctor direct mobile number to caller",
+    "notesBn": "রোগী কল করলে সরাসরি ডাক্তারের মোবাইল নম্বর দিতে হবে",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          2,
+          4
         ],
         "start": "11:00",
         "end": "13:00",
         "labelBn": "সকাল শিফট",
         "labelEn": "Morning Shift"
-      },
+      }
+    ]
+  },
+  {
+    "deptCode": "DERM",
+    "shift": "Morning",
+    "nameEn": "Asst. Prof. Dr. Yasmin Ara Zaman",
+    "nameBn": "সহকারী অধ্যাপক ডা. ইয়াসমিন আরা জামান",
+    "specialtyEn": "Skin & Dermatology",
+    "degrees": "MBBS, DDV, FCPS(SKIN VD), Fellowship Anthetic Medicine (Germany). Assistant Professor, Dept. of Dermatology & Venereology. Laser Specialist.",
+    "workPlace": "(DCIMCH)",
+    "freshVisit": "800 =",
+    "followUpVisit": "600 = For 30 Days",
+    "reportVisit": "Free For 15 Days",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01716304555",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "208",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
       {
         "days": [
-          6
+          6,
+          1,
+          3
+        ],
+        "start": "10:00",
+        "end": "13:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "DERM",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Sumaiya Parvin",
+    "nameBn": "সহকারী অধ্যাপক ডা. সুমাইয়া পারভীন",
+    "specialtyEn": "Skin & Dermatology",
+    "degrees": "MBBS (SSMC), BCS (Heath), DDV (BSMMU), Assistant Professor, Dept. of Dermatology, Trained in Dermatosurgery, Skin-VD & Allergy Diseases Specialist",
+    "workPlace": "SSMCH Mitford",
+    "freshVisit": "700 =",
+    "followUpVisit": "300 = For 30 Days",
+    "reportVisit": "200 = For 7 Days",
+    "roomExt": "217",
+    "attnExt": "*6319",
+    "doctorMobile": "01728871770",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "207",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "17:00",
+        "end": "19:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "NEPH",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Ariful Islam Mujumder",
+    "nameBn": "সহকারী অধ্যাপক ডা. আরিফুল ইসলাম মজুমদার",
+    "specialtyEn": "Nephrology /Kidney Medicine",
+    "degrees": "MBBS, BCS (Health), MD (Nephrology). Assistant Professor, Dept of Nephrology. Medicine & Kidney Diseases Specialist.",
+    "workPlace": "NIKDU",
+    "freshVisit": "1000 =",
+    "followUpVisit": "300 = For 7 days",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "01715596507",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "320",
+    "lift": "Lift 2",
+    "serialPhone": "01409137419",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          0,
+          2,
+          4
         ],
         "start": "19:00",
         "end": "21:00",
@@ -3712,613 +2795,91 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     ]
   },
   {
-    "deptCode": "PED",
-    "shift": "Morning",
-    "nameEn": "Assoc. Prof. Dr. Anwara Begum",
-    "nameBn": "সহযোগী অধ্যাপক ডা. আনোয়ারা বেগম",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, DCH (Vienna), MRSH (London) Former Asst. Prof, JRR Medical College, Sylhet. Associate Professor, Dept. of Paediatric. Child Neonatology Specialist. BMDC Reg: A-6092",
-    "workPlace": "DCIMCH",
+    "deptCode": "NEPH",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Salauddin Feroz",
+    "nameBn": "সহকারী অধ্যাপক ডা. সালাউদ্দিন ফিরোজ",
+    "specialtyEn": "Nephrology /Kidney Medicine",
+    "degrees": "MBBS, BCS (Health), MD (Nephrology).Assistant Professor, Dept. of Nephrology, Member International Society of Nephrology. Medicine, Kidney Diseases & Hypertension Specialist.",
+    "workPlace": "NIKDU",
     "freshVisit": "600 =",
-    "followUpVisit": "200 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "201",
-    "attnExt": "T 218",
-    "doctorMobile": "01711473130",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "318",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Rubana Mahjabin (Asha)",
-    "nameBn": "সহকারী অধ্যাপক ডা. রুবানা মাহজাবিন (আশা)",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, MD (Paediatrics), Assistant Professor, Dept. of Paediatrics. Neonate & Child Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "500 =",
-    "followUpVisit": "300 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01717712913",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "203",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "19:30",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Shamiha Seraj",
-    "nameBn": "সহকারী অধ্যাপক ডা. শামিহা সিরাজ",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, FCPS (Paediatrics), Assistant Professor, Dept. of Paediatrics. Neonate & Child Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "M= 500 = E= 600 =",
-    "followUpVisit": "200 = For 7 Days",
-    "reportVisit": "300 =",
-    "roomExt": "202",
-    "attnExt": "T 219",
-    "doctorMobile": "01711102113",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "302",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          0,
-          2,
-          3,
-          4
-        ],
-        "start": "19:30",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Evening",
-    "nameEn": "Prof. Dr. Helena Begum",
-    "nameBn": "অধ্যাপক ডা. হেলেনা বেগম",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, FCPS (Paediatrics), Fellow Haematology (India, USA). Professor & Head, Dept. of Paediatrics. Neonate & Child Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "300 = For 7 Days",
-    "reportVisit": "500 =",
-    "roomExt": "203",
-    "attnExt": "T 219",
-    "doctorMobile": "01711244030",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "305",
-    "lift": "Lift 2",
-    "serialPhone": "01707956311",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "15:00",
-        "end": "18:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Evening",
-    "nameEn": "Prof. Dr. Abu Tayab",
-    "nameBn": "অধ্যাপক ডা. আবু তৈয়ব",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, DCH, MD (Paediatrics), Professor, Dept. of Paediatric Medicine. Neonate & Child Diseases Specialist",
-    "workPlace": "Dhaka Shisu Hospital",
-    "freshVisit": "1000 =",
-    "followUpVisit": "300 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01714305833",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "210",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "20:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. Md. Atiqul Islam",
-    "nameBn": "অধ্যাপক ডা. মো. আতিকুল ইসলাম",
-    "specialtyEn": "Neonate & Child Specialist.",
-    "degrees": "MBBS, DCH, MD (Paediatrics), Professor, Dept. of Paediatric Medicine. Neonate & Child Specialist",
-    "workPlace": "Dhaka Shisu Hospital",
-    "freshVisit": "1000 =",
-    "followUpVisit": "600 - (Within 30 Days)",
-    "reportVisit": "Free (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "232 / *6258",
-    "doctorMobile": "",
-    "chamberOffNotice": "পরবর্তী নির্দেশ না দেওয়া পর্যন্ত চেম্বার করবেন না ইনফরমেশনে ইউসুফ ভাই",
-    "bhaban": "bld-2",
-    "room": "206",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "leaveSpec": {
-      "startDate": "2026-12-01",
-      "endDate": "2028-12-31",
-      "isIndefinite": true,
-      "reasonBn": "পরবর্তী নির্দেশ না দেওয়া পর্যন্ত চেম্বার করবেন না (তথ্য: ইউসুফ ভাই)।",
-      "reasonEn": "Chamber closed until further notice (per Yusuf Vai)."
-    },
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "14:00",
-        "end": "16:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. Mirza Md. Ziaul Islam",
-    "nameBn": "অধ্যাপক ডা. মির্জা মো. জিয়াউল ইসলাম",
-    "specialtyEn": "Neonate & Child Specialist.",
-    "degrees": "MBBS, MD (Paediatrics), Professor, Head of Dept. Paediatric Medicine. Neonate & Child Specialist",
-    "workPlace": "Dhaka Shisu Hospital",
-    "freshVisit": "1000 =",
-    "followUpVisit": "600 - (Within 30 Days)",
-    "reportVisit": "Free (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "232",
-    "doctorMobile": "01711178841",
-    "chamberOffNotice": "স্যার নিয়মিত আসেনা, পেশেন্ট কে বলা  যাবেনা. স্যার এর সাথে কথা বলে সিরিয়াল নিতে হবে",
-    "bhaban": "bld-2",
-    "room": "206",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "On Call available · Contact Sumaiya (Ext. 232) & talk to doctor before taking serial",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে · সুমাইয়া (এক্সটেনশন ২৩২) ও স্যারের সাথে কথা বলে সিরিয়াল নিতে হবে",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "14:00",
-        "end": "16:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Shamima Yeasmin",
-    "nameBn": "সহকারী অধ্যাপক ডা. শামীমা ইয়াসমিন",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, BCS, FCPS (Paediatrics)",
-    "workPlace": "Dhaka Shisu",
-    "freshVisit": "600 =",
-    "followUpVisit": "400 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "303",
-    "attnExt": "301/200/283",
-    "doctorMobile": "01711108826",
-    "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "302",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "18:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Farhana Afroz",
-    "nameBn": "সহকারী অধ্যাপক ডা. ফারহানা আফরোজ",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, DCH, FCPS (Paediatrics)",
-    "workPlace": "Enam",
-    "freshVisit": "500 =",
-    "followUpVisit": "200 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "215",
-    "attnExt": "8222",
-    "doctorMobile": "01711113450",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "205",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "18:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা শিফট (৬:০০ – ৭:০০)",
-        "labelEn": "Evening Shift (6:00pm - 7:00pm)"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Evening",
-    "nameEn": "Dr. Romana Akter Happy",
-    "nameBn": "ডা. রোমানা আক্তার হ্যাপি",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, BCS, FCPS (Paediatrics)",
-    "workPlace": "NINSH",
-    "freshVisit": "600 =",
-    "followUpVisit": "400 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "303",
-    "attnExt": "301/200/283",
-    "doctorMobile": "",
-    "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "302",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "Mobile note in sheet: 017125T 21829 (verify)",
-    "notesBn": "শীটে মোবাইল নম্বরে টাইপো আছে (যাচাই করুন)",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Evening",
-    "nameEn": "Dr. Ubanue Marma",
-    "nameBn": "ডা. উবানু মারমা",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, DCH, HIV Care",
-    "workPlace": "BSMMU",
-    "freshVisit": "500 =",
-    "followUpVisit": "300 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "202",
-    "attnExt": "T 218",
-    "doctorMobile": "01553428879",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "317",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "17:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Evening",
-    "nameEn": "Dr. Tahmida Ferdousi",
-    "nameBn": "ডা. তাহমিদা ফেরদৌসী",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, BCS(Health), FCPS (Paediatrics) Consultant, Dept. of Paediatric, Neonate & Child Specialist",
-    "workPlace": "ShSMCH",
-    "freshVisit": "600 =",
-    "followUpVisit": "400 = For 15 Days",
-    "reportVisit": "",
-    "roomExt": "302",
-    "attnExt": "T 218",
-    "doctorMobile": "01732789408",
-    "chamberOffNotice": "Morning Chamber Off",
-    "bhaban": "bld-1",
-    "room": "314",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "Morning Chamber Off (Evening Only)",
-    "notesBn": "সকালের চেম্বার বন্ধ (শুধু সন্ধ্যা শিফট)",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Morning",
-    "nameEn": "Assoc. Prof. Dr. Shayla Imam Kanta",
-    "nameBn": "সহযোগী অধ্যাপক ডা. শায়লা ইমাম কান্তা",
-    "specialtyEn": "Paediatrics & Neonatology & Neurology",
-    "degrees": "MBBS, MCPS, MD (Paediatrics), Associate Professor, Dept. of Paediatric Neuroscience & Child Development Center, Child Specialist",
-    "workPlace": "Dhaka Shisu Hospital",
-    "freshVisit": "1200 =",
-    "followUpVisit": "300 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "215",
-    "attnExt": "*6319",
-    "doctorMobile": "01712160876",
-    "chamberOffNotice": "10/12/26 To 18/12/26 Chamber OFF 19/12/26 Continue Chamber Open",
-    "bhaban": "bld-3",
-    "room": "205",
-    "lift": "Lift 1",
-    "serialPhone": "01409967354",
-    "notesEn": "",
-    "notesBn": "",
-    "leaveSpec": {
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-18",
-      "isIndefinite": false,
-      "reasonBn": "১০/১২/২৬ থেকে ১৮/১২/২৬ পর্যন্ত চেম্বার বন্ধ · ১৯/১২/২৬ থেকে নিয়মিত চলবে।",
-      "reasonEn": "Chamber OFF 10/12/26 to 18/12/26 · Reopens 19/12/26."
-    },
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          2,
-          3
-        ],
-        "start": "14:00",
-        "end": "16:00",
-        "labelBn": "বিকাল শিফট (সোম ও বৃহঃ বন্ধ)",
-        "labelEn": "Evening Shift (Mon & Thu Off)"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Morning",
-    "nameEn": "Asst. Prof. Dr. Tania Ferdous",
-    "nameBn": "সহকারী অধ্যাপক ডা. তানিয়া ফেরদৌস",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS, FCPS (Paediatrics), Assistant Professor, Dept. of Paediatric, Child Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "700 =",
     "followUpVisit": "",
     "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "T 219",
-    "doctorMobile": "01711451879",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "302",
-    "lift": "Lift 2",
-    "serialPhone": "10651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          5
-        ],
-        "start": "09:00",
-        "end": "11:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PED",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Md. Atikur Rahman",
-    "nameBn": "সহকারী অধ্যাপক ডা. মো. আতিকুর রহমান",
-    "specialtyEn": "Child/Paediatrics",
-    "degrees": "MBBS (Dhaka), CCD (BIRDEM), DCH (Child) – BSMMU (PG Hospital), Newborn & Child Disease Specialist. Assistant Professor – Department of Pediatrics",
-    "workPlace": "IMCH",
-    "freshVisit": "600 =",
-    "followUpVisit": "400 -(Old pt) After 3 Month",
-    "reportVisit": "Free (Within 3 days)",
-    "roomExt": "",
+    "roomExt": "507",
     "attnExt": "T 218",
-    "doctorMobile": "01716505143 01616505143",
+    "doctorMobile": "01819273706",
     "chamberOffNotice": "",
     "bhaban": "bld-1",
-    "room": "302 / 313",
+    "room": "320",
     "lift": "Lift 2",
-    "serialPhone": "09610910651",
+    "serialPhone": "01409137419",
     "notesEn": "",
     "notesBn": "",
     "slots": [
       {
         "days": [
           6,
-          0,
           1,
-          2,
-          3,
-          4
+          3
         ],
         "start": "19:00",
-        "end": "23:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      },
-      {
-        "days": [
-          5
-        ],
-        "start": "18:00",
-        "end": "22:00",
+        "end": "21:00",
         "labelBn": "সন্ধ্যা / বিকাল শিফট",
         "labelEn": "Evening Shift"
       }
     ]
   },
   {
-    "deptCode": "CNEP",
+    "deptCode": "NEPH",
     "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. A.N.M Saiful Hasan",
-    "nameBn": "সহযোগী অধ্যাপক ডা. এ.এন.এম সাইফুল হাসান",
-    "specialtyEn": "Child Nephrology",
-    "degrees": "MBBS, BCS(Health), MD (Nephrology) Associate Professor, Dept. of Child Nephrology & Child Specialist",
+    "nameEn": "Dr. Md. Saiful Ahammad Sarker",
+    "nameBn": "ডা. মো. সাইফুল আহাম্মদ সরকার",
+    "specialtyEn": "Nephrology /Kidney Medicine",
+    "degrees": "MBBS, BCS (Health), CCD (BIRDEM), MD (Nephrology), (PG Hospital),, Consultant, Dept. of Nephrology",
+    "workPlace": "NIKDU",
+    "freshVisit": "600 =",
+    "followUpVisit": "400 -(Old pt) After 1Month",
+    "reportVisit": "200 (Within 7 days)",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "01922789648",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "312",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "17:00",
+        "end": "19:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "NEPH",
+    "shift": "Evening",
+    "nameEn": "Dr. Golam Faisal",
+    "nameBn": "ডা. গোলাম ফয়সাল",
+    "specialtyEn": "Nephrology /Kidney",
+    "degrees": "MBBS, MD (Nephrology). Consultant, Dept. of Nephrology",
     "workPlace": "DCIMCH",
     "freshVisit": "700 =",
     "followUpVisit": "",
-    "reportVisit": "300 =",
+    "reportVisit": "",
     "roomExt": "",
     "attnExt": "T 218",
-    "doctorMobile": "01720212987",
+    "doctorMobile": "01910543182",
     "chamberOffNotice": "",
     "bhaban": "bld-1",
     "room": "—",
@@ -4329,368 +2890,9 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     "slots": [
       {
         "days": [
+          1,
           4,
           5
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "CHAE",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Manifa Afrin",
-    "nameBn": "সহযোগী অধ্যাপক ডা. মনিফা আফরিন",
-    "specialtyEn": "Pediatrics, Haematology & Oncology",
-    "degrees": "MBBS, DCH, MD (Pediatric), Higher Training in Paediatric ICU (IPGMR, Chandigarh, India), Associate Professor, Dept. of Paediatrics. Child Specialist & Neonatologist. BMDC Reg: A-32719",
-    "workPlace": "UMC, Dhaka",
-    "freshVisit": "800 =",
-    "followUpVisit": "400 = For 30 Days",
-    "reportVisit": "0 For 15 Days",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "01712089368",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "309",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "20:00",
-        "end": "21:30",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "CHAE",
-    "shift": "Morning",
-    "nameEn": "Asst. Prof. Dr. Umme Nusrat Ara",
-    "nameBn": "সহকারী অধ্যাপক ডা. উম্মে নুসরাত আরা",
-    "specialtyEn": "Pediatrics, Haematology & Oncology",
-    "degrees": "MBBS, MD (Paediatric Haematology & Oncology) Assistant Professor, Dept of Paediatric Haematology & Oncology. BMDC Reg: A-64844",
-    "workPlace": "Dhaka Shishu Hospital (DCIMCH)",
-    "freshVisit": "700 =",
-    "followUpVisit": "500 = (Within 30 days)",
-    "reportVisit": "Free (Within 7 days)",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "01716966419",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "309",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          5
-        ],
-        "start": "14:30",
-        "end": "15:30",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "14:00",
-        "end": "15:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PSUR",
-    "shift": "Morning & Evening",
-    "nameEn": "Assoc. Prof. Dr. Md. Shamsuzzaman Khan",
-    "nameBn": "সহযোগী অধ্যাপক ডা. মো. শামসুজ্জামান খান",
-    "specialtyEn": "Paediatrics Surgery",
-    "degrees": "MBBS,MS (Paediatrics Surgery), Associate Professor, Dept. of Peadiatric Surgery.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "800 =",
-    "followUpVisit": "After 7 days visit- 800 -",
-    "reportVisit": "Free (Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "T 218 / 200/283",
-    "doctorMobile": "01716108000",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "320",
-    "lift": "Lift 2",
-    "serialPhone": "01913342823",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "13:30",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "17:00",
-        "end": "18:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PSUR",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Delwar Hossain",
-    "nameBn": "সহকারী অধ্যাপক ডা. দেলোয়ার হোসেন",
-    "specialtyEn": "Paediatric Surgery & Child Neurosurgery",
-    "degrees": "MBBS (Dhaka), MS (Pediatric Surgery), FACS (USA) Paediatric Nutrition PGPN (Boston USA), Assistant Professor. Dept. of Paediatric. Paediatric Surgery & Paediatric Neurosurgery Specialist.",
-    "workPlace": "Dhaka Shishu Hospital (DCIMCH)",
-    "freshVisit": "800 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "200/283",
-    "doctorMobile": "01711546845",
-    "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "301",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PSUR",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Samiul Hasan",
-    "nameBn": "সহযোগী অধ্যাপক ডা. সামিউল হাসান",
-    "specialtyEn": "Pediatric Surgery & Pediatric Urology",
-    "degrees": "MBBS, MS (Peadiatric Surgery), Associate Professor, Dept. of Peadiatric and Neonatal Surgery. Neonatal, Peadiatric Surgery & Peadiatric Urology Specialist.",
-    "workPlace": "BD Shisu Hospital",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 2-3 Months",
-    "reportVisit": "Free for 7 Days",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01712886034",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "203",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "17:00",
-        "end": "19:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PSUR",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. S.M Nazmul Islam",
-    "nameBn": "সহকারী অধ্যাপক ডা. এস.এম নাজমুল ইসলাম",
-    "specialtyEn": "(Pediatric Surgery)",
-    "degrees": "MBBS, MS (Pediatric Surgery)",
-    "workPlace": "BSHI",
-    "freshVisit": "800 =",
-    "followUpVisit": "300 = for 7 Days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "T 218",
-    "doctorMobile": "",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "309",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "20:00",
-        "end": "22:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PLAS",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. M. A. Hamid (Palash)",
-    "nameBn": "সহযোগী অধ্যাপক ডা. এম. এ. হামিদ (পলাশ)",
-    "specialtyEn": "Plastic Surgery & Burn",
-    "degrees": "MBBS (DMC), BCS (Health). FCPS (Plastic Surgery), Associate Professor, Dept. Plastic Surgery & Burn. Fellowship in Microsurgery & Cancer Reconstruction (Japan) Specialist in Plastic & Cosmetic Surgery",
-    "workPlace": "SHNI of Burn & Plastic Surgery",
-    "freshVisit": "1000 =",
-    "followUpVisit": "",
-    "reportVisit": "500 = (Within 7 days)",
-    "roomExt": "204",
-    "attnExt": "T 219",
-    "doctorMobile": "01712132376",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "322",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "On Call available",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা শিফট (রবি, মঙ্গল, বৃহঃ অন কল)",
-        "labelEn": "Evening (Sun, Tue, Thu On Call)"
-      }
-    ]
-  },
-  {
-    "deptCode": "PSYC",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Niaz Mohammad Khan",
-    "nameBn": "সহযোগী অধ্যাপক ডা. নিয়াজ মোহাম্মদ খান",
-    "specialtyEn": "Psychiatrist",
-    "degrees": "MBBS, BCS, MCPS, FCPS (Psychiatrist), MD (Child & Adolescent Psychiatry)",
-    "workPlace": "NIMH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "214",
-    "attnExt": "8222",
-    "doctorMobile": "01671385550",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "204",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          1,
-          3
-        ],
-        "start": "15:00",
-        "end": "18:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "PSYC",
-    "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Rubaiyat Ferdush",
-    "nameBn": "সহকারী অধ্যাপক ডা. রুবাইয়াত ফেরদৌস",
-    "specialtyEn": "Psychiatry",
-    "degrees": "MBBS, MCPS, FCPS (Psychiatry) Special Training In Sexual Medicine (India), Assistant Professor, Dept. of Psychiatry.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "M-500 = E-1000 =",
-    "followUpVisit": "500 = (After 7 Days )",
-    "reportVisit": "Free (Within 7 days)",
-    "roomExt": "",
-    "attnExt": "*6319",
-    "doctorMobile": "01710952807 / 01994586270",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "202",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6,
-          1,
-          3
         ],
         "start": "19:00",
         "end": "21:00",
@@ -4700,60 +2902,57 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     ]
   },
   {
-    "deptCode": "CHES",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. Rashidul Hasan",
-    "nameBn": "অধ্যাপক ডা. রাশিদুল হাসান",
-    "specialtyEn": "Resperitory Medicine (Chest)",
-    "degrees": "MBBS, MCPS, FCPS, MD",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1500 =",
-    "followUpVisit": "600 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "302",
-    "attnExt": "200",
-    "doctorMobile": "01711576783",
+    "deptCode": "NEUR",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Md. Merazul Islam Sheikh (Meraz)",
+    "nameBn": "সহকারী অধ্যাপক ডা. মো. মেরাজুল ইসলাম শেখ (মেরাজ)",
+    "specialtyEn": "Neurology & Medicine",
+    "degrees": "MBBS, BCS (Health), FCPS (Medicine), FCPS (Neurology). Assistant Professor, Dept. of Neurology, Neuromedicine & Medicine Specialist.",
+    "workPlace": "NINSH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "700 = For 1 month",
+    "reportVisit": "300 =For 7 Days",
+    "roomExt": "216",
+    "attnExt": "*6319",
+    "doctorMobile": "01716034806",
     "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "301",
-    "lift": "Lift 2",
-    "serialPhone": "01733480107",
-    "notesEn": "Alternate Serial: 01785777799",
-    "notesBn": "বিকল্প সিরিয়াল নম্বর: 01785777799",
+    "bhaban": "bld-3",
+    "room": "206",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "Info Desk: 01611088375",
+    "notesBn": "তথ্যের জন্য: 01611088375",
     "slots": [
       {
         "days": [
           6,
-          0,
           1,
-          2,
-          3,
-          4
+          3
         ],
-        "start": "09:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
+        "start": "20:00",
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
       }
     ]
   },
   {
-    "deptCode": "CHES",
-    "shift": "Morning",
-    "nameEn": "Dr. Rawnak jahan",
-    "nameBn": "ডা. রওনক জাহান",
-    "specialtyEn": "Resperitory Medicine (Chest)",
-    "degrees": "MBBS, MD (Chest)",
-    "workPlace": "DCIMCH",
-    "freshVisit": "400 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "215",
-    "attnExt": "8222",
-    "doctorMobile": "01720290784",
+    "deptCode": "NEUR",
+    "shift": "Evening",
+    "nameEn": "Dr. Md. Ashrafuzzaman Khan",
+    "nameBn": "ডা. মো. আশরাফুজ্জামান খান",
+    "specialtyEn": "Neurology",
+    "degrees": "MBBS, MD (Neurology). Consultant. Dept. of Neurology, Neuromedicine Specialist.",
+    "workPlace": "NINSH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "600 = For 1 month",
+    "reportVisit": "400 =For 7 Days",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01914684088",
     "chamberOffNotice": "",
     "bhaban": "bld-3",
-    "room": "205",
+    "room": "206",
     "lift": "Lift 1",
     "serialPhone": "09610910651",
     "notesEn": "",
@@ -4761,14 +2960,14 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     "slots": [
       {
         "days": [
-          6,
-          1,
+          0,
+          2,
           4
         ],
-        "start": "10:00",
-        "end": "13:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
+        "start": "18:00",
+        "end": "20:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
       }
     ]
   },
@@ -4892,490 +3091,6 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         "end": "21:30",
         "labelBn": "রাত শিফট (শনি ও শুক্র বন্ধ)",
         "labelEn": "Evening (Sat & Fri Off)"
-      }
-    ]
-  },
-  {
-    "deptCode": "SURG",
-    "shift": "Morning",
-    "nameEn": "Prof. Dr. S. M Amjad Hossain",
-    "nameBn": "অধ্যাপক ডা. এস. এম আমজাদ হোসেন",
-    "specialtyEn": "General Surgery & Colorectal and Laparoscopy",
-    "degrees": "MBBS, FCPS (Surgery) Professor, Head & Academic Co-ordinator, Dept. of Surgery. Specialist In General & Laparoscopic Surgeon.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 15 Days",
-    "reportVisit": "500 = For 7 Days",
-    "roomExt": "209",
-    "attnExt": "T 218",
-    "doctorMobile": "01711-284203",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "311",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "08:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট (সকাল ৮টা–১১টা / ২টা)",
-        "labelEn": "Morning Shift (8am-11am / 2pm)"
-      }
-    ]
-  },
-  {
-    "deptCode": "SURG",
-    "shift": "Morning & Evening",
-    "nameEn": "Prof. Dr. A.B.M Abdul Matin",
-    "nameBn": "অধ্যাপক ডা. এ.বি.এম আব্দুল মতিন",
-    "specialtyEn": "General Surgery & Colorectal and Laparoscopy",
-    "degrees": "MBBS, FCPS (Surgery), Professor, Dept. of Surgery. General & Laparoscopic Sugeon Specialist.",
-    "workPlace": "DCIMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "300 = For 7 Days",
-    "reportVisit": "",
-    "roomExt": "207",
-    "attnExt": "M: T 219 / E: T 218",
-    "doctorMobile": "01819221920",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "303 / 311",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "bhaban": "bld-1",
-        "room": "303",
-        "lift": "Lift 2",
-        "labelBn": "সকাল শিফট (রুম ৩০৩)",
-        "labelEn": "Morning Shift (Room 303)"
-      },
-      {
-        "days": [
-          1,
-          2
-        ],
-        "start": "16:00",
-        "end": "18:00",
-        "bhaban": "bld-1",
-        "room": "311",
-        "lift": "Lift 2",
-        "labelBn": "বিকাল শিফট (রুম ৩১১)",
-        "labelEn": "Evening Shift (Room 311)"
-      }
-    ]
-  },
-  {
-    "deptCode": "SURG",
-    "shift": "Morning & Evening",
-    "nameEn": "Assoc. Prof. Dr. Tasnim Binte Siddique",
-    "nameBn": "সহযোগী অধ্যাপক ডা. তাসনিম বিনতে সিদ্দিকী",
-    "specialtyEn": "General Surgery & Breast, Colorectal and Laparoscopy",
-    "degrees": "MBBS",
-    "workPlace": "DCIMCH",
-    "freshVisit": "700 =",
-    "followUpVisit": "300 For 7 Days",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "M- T 218 / E- 232/258",
-    "doctorMobile": "01711464336",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "315 / 210",
-    "lift": "Lift 2 / Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "bhaban": "bld-1",
-        "room": "315",
-        "lift": "Lift 2",
-        "labelBn": "সকাল শিফট (ভবন ১, রুম ৩১৫)",
-        "labelEn": "Morning Shift (Bhaban 1, Rm 315)"
-      },
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "bhaban": "bld-2",
-        "room": "210",
-        "lift": "Lift 1",
-        "labelBn": "সন্ধ্যা শিফট (ভবন ২, রুম ২১০)",
-        "labelEn": "Evening Shift (Bhaban 2, Rm 210)"
-      }
-    ]
-  },
-  {
-    "deptCode": "SURG",
-    "shift": "Morning & Evening",
-    "nameEn": "Asst. Prof. Dr. Sadique Salehin",
-    "nameBn": "সহকারী অধ্যাপক ডা. সাদিক সালেহীন",
-    "specialtyEn": "General Surgery Laparoscopy",
-    "degrees": "MBBS, BCS (Health), FCPS (Surgery),Assistant Professor, Dept. of Surgery. Specialist in General & Laparoscopic Surgeon. BMDC No: A-49098",
-    "workPlace": "ShSMCH",
-    "freshVisit": "M- 600 = E- 600 =",
-    "followUpVisit": "Free for 7 Days",
-    "reportVisit": "",
-    "roomExt": "602",
-    "attnExt": "T 218",
-    "doctorMobile": "01752388616",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "318",
-    "lift": "Lift 2",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6
-        ],
-        "start": "09:00",
-        "end": "14:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
-      },
-      {
-        "days": [
-          6
-        ],
-        "start": "17:00",
-        "end": "20:30",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "SURG",
-    "shift": "Evening",
-    "nameEn": "Prof. Dr. Syed Khalid Hasan",
-    "nameBn": "অধ্যাপক ডা. সৈয়দ খালিদ হাসান",
-    "specialtyEn": "General Surgery & Colorectal Surgery",
-    "degrees": "MBBS, MRCS (England), FCPS, FACS, Highly trained in Colorectal Surgery Professor, General Hospital, Singapore, Professor, Dept. of Surgery",
-    "workPlace": "Bangladesh Medical College & Hospital, Dhaka",
-    "freshVisit": "1000 =",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "232 / *6258",
-    "doctorMobile": "",
-    "chamberOffNotice": "",
-    "bhaban": "bld-2",
-    "room": "207",
-    "lift": "Lift 1",
-    "serialPhone": "01409967475",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": "17:30",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "SURG",
-    "shift": "Evening",
-    "nameEn": "Dr. A.S.M Farhad Ul Hasan",
-    "nameBn": "ডা. এ.এস.এম ফরহাদ উল হাসান",
-    "specialtyEn": "General Surgery & Breast, Colorectal and Laparoscopy",
-    "degrees": "MBBS, BCS (Health), FCPS (Surgery), MS (Surgery), Consultant, Dept. of Surgery. General & Laparoscopic Surgeon.",
-    "workPlace": "ShSMCH",
-    "freshVisit": "700 =",
-    "followUpVisit": "300 = For 7 days",
-    "reportVisit": "",
-    "roomExt": "406",
-    "attnExt": "401/200/283",
-    "doctorMobile": "01611084112 01716505270",
-    "chamberOffNotice": "",
-    "bhaban": "bld-4",
-    "room": "405",
-    "lift": "Lift 3",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          3
-        ],
-        "start": "19:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "COLO",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Md. Nur Hossain Bhuiyan Shaheen",
-    "nameBn": "সহযোগী অধ্যাপক ডা. মো. নূর হোসেন ভূঁইয়া শাহীন",
-    "specialtyEn": "General Surgery & Colorectal and Laparoscopy and Proctology",
-    "degrees": "MBBS, FCPS (Surgery), FMAS, FACS, FRCS",
-    "workPlace": "ShSMCH",
-    "freshVisit": "—",
-    "followUpVisit": "",
-    "reportVisit": "",
-    "roomExt": "",
-    "attnExt": "T 219",
-    "doctorMobile": "01712467317",
-    "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "—",
-    "lift": "Lift 2",
-    "serialPhone": "01409967444",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "16:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "COLO",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Bilkis Fatema",
-    "nameBn": "সহযোগী অধ্যাপক ডা. বিলকিস ফাতেমা",
-    "specialtyEn": "General Surgery, Breast, Colorectal, Laparoscopy and Pelvic Floor",
-    "degrees": "MBBS, FCPS (Surgery), MCPS (Surgery), MS (Colorectal Surgery), Associate Professor, Dept. of Colorectal Surgery, Trained in Pelvic Floor Disorder Management (USA). BMDC Reg: A-38627",
-    "workPlace": "DMC Hospital",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = for 30 days 700 = for 2 Month",
-    "reportVisit": "300 = For 7 Days",
-    "roomExt": "",
-    "attnExt": "*6320",
-    "doctorMobile": "01711392740",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "301",
-    "lift": "Lift 2",
-    "serialPhone": "01409967444",
-    "notesEn": "On Call available",
-    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
-    "slots": [
-      {
-        "days": [
-          6,
-          1,
-          3
-        ],
-        "start": "17:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা শিফট",
-        "labelEn": "Evening Shift"
-      },
-      {
-        "days": [
-          4
-        ],
-        "start": "20:00",
-        "end": "21:00",
-        "labelBn": "বৃহস্পতিবার জরুরি অন কল",
-        "labelEn": "Thu On Call Emergency"
-      }
-    ]
-  },
-  {
-    "deptCode": "COLO",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Ismat Jahan Lima",
-    "nameBn": "সহযোগী অধ্যাপক ডা. ইসমত জাহান লিমা",
-    "specialtyEn": "General Surgery, Breast, Colorectal, Laparoscopy and Pelvic Floor",
-    "degrees": "MBBS, BCS, FCPS (Surgery, Gold Medalist), MS (Colorectal Surgery), (MRCS) England, (FACS) USA. Associate Professor, Dept. of Colorectal Surgery, Laparoscopic, Colorectal & Pelvic Floor Surgeon. BMDC Reg: A-41042",
-    "workPlace": "ShSMCH",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = for 30 days",
-    "reportVisit": "300 = For 7 Days",
-    "roomExt": "",
-    "attnExt": "8320",
-    "doctorMobile": "01682926323",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "310",
-    "lift": "Lift 2",
-    "serialPhone": "01409967444",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2,
-          4
-        ],
-        "start": "15:00",
-        "end": "17:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "COLO",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Fowzia Sultana",
-    "nameBn": "সহকারী অধ্যাপক ডা. ফৌজিয়া সুলতানা",
-    "specialtyEn": "General Surgery, Breast, Colorectal, Laparoscopy and Pelvic Floor",
-    "degrees": "MBBS, FCPS (Surgery), Assistant Professor, Dept. of Surgery.",
-    "workPlace": "Delta Medical College & Hospital.",
-    "freshVisit": "700 =",
-    "followUpVisit": "500 = for 30 days 700 = for 2 Month",
-    "reportVisit": "300 = For 7 Days",
-    "roomExt": "",
-    "attnExt": "*6320",
-    "doctorMobile": "",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "310",
-    "lift": "Lift 2",
-    "serialPhone": "01409967444",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          0,
-          2
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "COLO",
-    "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Krishna Pada Saha",
-    "nameBn": "সহকারী অধ্যাপক ডা. কৃষ্ণ পদ সাহা",
-    "specialtyEn": "General Surgery, Breast, Colorectal & Laparoscopy",
-    "degrees": "MBBS, BCS, (Health), FCPS (Surgery), MS (Colorectal Surgery). FACS (USA), Assistant Professor, Dept. of Colorectal Surgery. Laparoscopic, Colorectal and Cancer Surgeon. BMDC Reg: A-39758",
-    "workPlace": "BSMMU PG Hospital",
-    "freshVisit": "1000 =",
-    "followUpVisit": "500 = for 30 days",
-    "reportVisit": "300 = For 7 Days",
-    "roomExt": "",
-    "attnExt": "*6320",
-    "doctorMobile": "01716952990",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "302",
-    "lift": "Lift 2",
-    "serialPhone": "01409967444",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          0,
-          1,
-          2,
-          3
-        ],
-        "start": "18:00",
-        "end": "21:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
-      }
-    ]
-  },
-  {
-    "deptCode": "COLO",
-    "shift": "Evening",
-    "nameEn": "Dr. Md. Nahid Reza (Ripon)",
-    "nameBn": "ডা. মো. নাহিদ রেজা (রিপন)",
-    "specialtyEn": "General Surgery, Breast, Colorectal & Laparoscopy",
-    "degrees": "MBBS, BCS (Health), MS (General Surgery), FCPS (Cholorectal Surgery),, Consultant, Dept. of Surgery",
-    "workPlace": "DCIMCH",
-    "freshVisit": "600 =",
-    "followUpVisit": "500 -(Within 1 Month)",
-    "reportVisit": "300 -(Within 7 Days)",
-    "roomExt": "",
-    "attnExt": "*6320",
-    "doctorMobile": "",
-    "chamberOffNotice": "",
-    "bhaban": "bld-3",
-    "room": "310",
-    "lift": "Lift 2",
-    "serialPhone": "01409967444",
-    "notesEn": "",
-    "notesBn": "",
-    "slots": [
-      {
-        "days": [
-          6,
-          1
-        ],
-        "start": "18:00",
-        "end": "20:00",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
       }
     ]
   },
@@ -5593,22 +3308,22 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
     ]
   },
   {
-    "deptCode": "VASC",
-    "shift": "Evening",
-    "nameEn": "Assoc. Prof. Dr. Anisuzzaman",
-    "nameBn": "সহযোগী অধ্যাপক ডা. আনিসুজ্জামান",
-    "specialtyEn": "Vascular Surgery & Cardiac Surgery",
-    "degrees": "MBBS (DMC), MS (BSMMU), FACS (USA), Fellow, WHO (Escorts,Delhi), BCS (Health). Advance Training in Cardiac Surgery, Special Expertise in Aorta & Venacava Surgery. Associate Professor, Dept. of Cardiovascular & Surgery. Heart, Vascular Surgery, Doppler & Endovascular Specialist.",
-    "workPlace": "NICVD",
+    "deptCode": "EYE",
+    "shift": "Morning & Evening",
+    "nameEn": "Prof. Dr. Utpal Kumar Kundu",
+    "nameBn": "অধ্যাপক ডা. উৎপল কুমার কুণ্ডু",
+    "specialtyEn": "Eye- Glaucoma & Phaco Surgeon",
+    "degrees": "DO, MCPS (Ophthalmology) MS (Ophthalmology) Professor & Head, Dept of Ophthalmology.",
+    "workPlace": "DCIMCH",
     "freshVisit": "1000 =",
-    "followUpVisit": "500 = For 30 Days",
-    "reportVisit": "",
-    "roomExt": "404",
+    "followUpVisit": "Free (For 7 days) within 1 Month 800",
+    "reportVisit": "Free (within 7 days) After 7 days 600",
+    "roomExt": "",
     "attnExt": "T 219",
-    "doctorMobile": "01717180057",
+    "doctorMobile": "01717225687",
     "chamberOffNotice": "",
     "bhaban": "bld-1",
-    "room": "322",
+    "room": "308",
     "lift": "Lift 2",
     "serialPhone": "09610910651",
     "notesEn": "",
@@ -5623,34 +3338,55 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
           3,
           4
         ],
+        "start": "08:00",
+        "end": "14:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6,
+          0
+        ],
         "start": "20:00",
-        "end": "21:30",
-        "labelBn": "সন্ধ্যা / বিকাল শিফট",
-        "labelEn": "Evening Shift"
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা (শনি ও রবি)",
+        "labelEn": "Evening (Sat & Sun)"
+      },
+      {
+        "days": [
+          2,
+          3,
+          4
+        ],
+        "start": "15:30",
+        "end": "16:30",
+        "labelBn": "বিকাল (মঙ্গল–বৃহঃ)",
+        "labelEn": "Afternoon (Tue–Thu)"
       }
     ]
   },
   {
-    "deptCode": "VASC",
+    "deptCode": "COLO",
     "shift": "Evening",
-    "nameEn": "Asst. Prof. Dr. Swadesh Ranjan Sarker",
-    "nameBn": "সহকারী অধ্যাপক ডা. স্বদেশ রঞ্জন সরকার",
-    "specialtyEn": "Vascular Surgery & Cardiac Surgery",
-    "degrees": "MBBS, MS (Cardiovascular & Thoracic Surgery), Assistant Professor (Vascular Surgery), (NICVD). Vascular & Endovascular Surgeon. BMDC Reg. No: A-36533",
-    "workPlace": "NICVD",
-    "freshVisit": "700 =",
-    "followUpVisit": "",
-    "reportVisit": "Free (Within 7 Days)",
+    "nameEn": "Assoc. Prof. Dr. Bilkis Fatema",
+    "nameBn": "সহযোগী অধ্যাপক ডা. বিলকিস ফাতেমা",
+    "specialtyEn": "General Surgery, Breast, Colorectal, Laparoscopy and Pelvic Floor",
+    "degrees": "MBBS, FCPS (Surgery), MCPS (Surgery), MS (Colorectal Surgery), Associate Professor, Dept. of Colorectal Surgery, Trained in Pelvic Floor Disorder Management (USA). BMDC Reg: A-38627",
+    "workPlace": "DMC Hospital",
+    "freshVisit": "1000 =",
+    "followUpVisit": "500 = for 30 days 700 = for 2 Month",
+    "reportVisit": "300 = For 7 Days",
     "roomExt": "",
-    "attnExt": "232 / *6258",
-    "doctorMobile": "01675399572",
+    "attnExt": "*6320",
+    "doctorMobile": "01711392740",
     "chamberOffNotice": "",
-    "bhaban": "bld-2",
-    "room": "206",
-    "lift": "Lift 1",
-    "serialPhone": "09610910651",
-    "notesEn": "",
-    "notesBn": "",
+    "bhaban": "bld-3",
+    "room": "301",
+    "lift": "Lift 2",
+    "serialPhone": "01409967444",
+    "notesEn": "On Call available",
+    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
     "slots": [
       {
         "days": [
@@ -5660,30 +3396,73 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         ],
         "start": "17:00",
         "end": "20:00",
+        "labelBn": "সন্ধ্যা শিফট",
+        "labelEn": "Evening Shift"
+      },
+      {
+        "days": [
+          4
+        ],
+        "start": "20:00",
+        "end": "21:00",
+        "labelBn": "বৃহস্পতিবার জরুরি অন কল",
+        "labelEn": "Thu On Call Emergency"
+      }
+    ]
+  },
+  {
+    "deptCode": "COLO",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Fowzia Sultana",
+    "nameBn": "সহকারী অধ্যাপক ডা. ফৌজিয়া সুলতানা",
+    "specialtyEn": "General Surgery, Breast, Colorectal, Laparoscopy and Pelvic Floor",
+    "degrees": "MBBS, FCPS (Surgery), Assistant Professor, Dept. of Surgery.",
+    "workPlace": "Delta Medical College & Hospital.",
+    "freshVisit": "700 =",
+    "followUpVisit": "500 = for 30 days 700 = for 2 Month",
+    "reportVisit": "300 = For 7 Days",
+    "roomExt": "",
+    "attnExt": "*6320",
+    "doctorMobile": "",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "310",
+    "lift": "Lift 2",
+    "serialPhone": "01409967444",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          0,
+          2
+        ],
+        "start": "18:00",
+        "end": "20:00",
         "labelBn": "সন্ধ্যা / বিকাল শিফট",
         "labelEn": "Evening Shift"
       }
     ]
   },
   {
-    "deptCode": "DENT",
-    "shift": "Morning",
-    "nameEn": "Dr. Md. Abdullah Al Mamun",
-    "nameBn": "ডা. মো. আব্দুল্লাহ আল মামুন",
-    "specialtyEn": "Dentist",
-    "degrees": "BDS (DU), PGT (Conservative & Endodontics Dentistry) Consultant, Dept. of (Oral & Demtal Surgeon), BMDC Reg: 11783",
-    "workPlace": "ShSMCH (DCIMCH)",
-    "freshVisit": "500 =",
-    "followUpVisit": "",
-    "reportVisit": "",
+    "deptCode": "COLO",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Krishna Pada Saha",
+    "nameBn": "সহকারী অধ্যাপক ডা. কৃষ্ণ পদ সাহা",
+    "specialtyEn": "General Surgery, Breast, Colorectal & Laparoscopy",
+    "degrees": "MBBS, BCS, (Health), FCPS (Surgery), MS (Colorectal Surgery). FACS (USA), Assistant Professor, Dept. of Colorectal Surgery. Laparoscopic, Colorectal and Cancer Surgeon. BMDC Reg: A-39758",
+    "workPlace": "BSMMU PG Hospital",
+    "freshVisit": "1000 =",
+    "followUpVisit": "500 = for 30 days",
+    "reportVisit": "300 = For 7 Days",
     "roomExt": "",
-    "attnExt": "616",
-    "doctorMobile": "01678828240",
+    "attnExt": "*6320",
+    "doctorMobile": "01716952990",
     "chamberOffNotice": "",
-    "bhaban": "bld-1",
-    "room": "—",
-    "lift": "Lift 10",
-    "serialPhone": "09610910651",
+    "bhaban": "bld-3",
+    "room": "302",
+    "lift": "Lift 2",
+    "serialPhone": "01409967444",
     "notesEn": "",
     "notesBn": "",
     "slots": [
@@ -5693,34 +3472,136 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
           0,
           1,
           2,
-          3,
-          4
+          3
         ],
-        "start": "10:00",
-        "end": "16:00",
-        "labelBn": "সকাল শিফট",
-        "labelEn": "Morning Shift"
+        "start": "18:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
       }
     ]
   },
   {
-    "deptCode": "DENT",
+    "deptCode": "COLO",
     "shift": "Evening",
-    "nameEn": "Dr. Mahadi Hasan Sarker",
-    "nameBn": "ডা. মাহাদী হাসান সরকার",
-    "specialtyEn": "Dentist",
-    "degrees": "BDS (DU), PGT (Oral & Maxillofacial Suegery), Consultant, Dept. of (Oral & Dental Surgeon). BMDC Reg: 8437",
-    "workPlace": "DDCH",
-    "freshVisit": "500 =",
-    "followUpVisit": "",
-    "reportVisit": "",
+    "nameEn": "Dr. Md. Nahid Reza (Ripon)",
+    "nameBn": "ডা. মো. নাহিদ রেজা (রিপন)",
+    "specialtyEn": "General Surgery, Breast, Colorectal & Laparoscopy",
+    "degrees": "MBBS, BCS (Health), MS (General Surgery), FCPS (Cholorectal Surgery),, Consultant, Dept. of Surgery",
+    "workPlace": "DCIMCH",
+    "freshVisit": "600 =",
+    "followUpVisit": "500 -(Within 1 Month)",
+    "reportVisit": "300 -(Within 7 Days)",
     "roomExt": "",
-    "attnExt": "616",
-    "doctorMobile": "01912508751",
+    "attnExt": "*6320",
+    "doctorMobile": "",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "310",
+    "lift": "Lift 2",
+    "serialPhone": "01409967444",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          1
+        ],
+        "start": "18:00",
+        "end": "20:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PHYS",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. AKM Asad-Ud-Doza",
+    "nameBn": "সহকারী অধ্যাপক ডা. এ.কে.এম আসাদ-উদ-দোজা",
+    "specialtyEn": "Physical Medicine",
+    "degrees": "MBBS, FCPS (Physical Medicine) ,, Assistant Professor, Dept. of Physical Medicine",
+    "workPlace": "BIRDEM General Hospital",
+    "freshVisit": "800 =",
+    "followUpVisit": "300 = For 14 days",
+    "reportVisit": "300 =",
+    "roomExt": "708",
+    "attnExt": "T 218",
+    "doctorMobile": "01919431376",
     "chamberOffNotice": "",
     "bhaban": "bld-1",
-    "room": "—",
-    "lift": "Lift 10",
+    "room": "316",
+    "lift": "Lift 2",
+    "serialPhone": "01755345825",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          0,
+          2,
+          4
+        ],
+        "start": "20:00",
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PHYS",
+    "shift": "Evening",
+    "nameEn": "Dr. A.B.M. Mehedi",
+    "nameBn": "ডা. এ.বি.এম. মেহেদী",
+    "specialtyEn": "Physical Medicine",
+    "degrees": "MBBS, BCS (Health), FCPS (Physical Medicine),, Consultant. Dept. of Physical Medicine",
+    "workPlace": "NITOR",
+    "freshVisit": "600 =",
+    "followUpVisit": "400 - (Within 30 Days)",
+    "reportVisit": "200 - (Within 7 Days)",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01956712447",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "204",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          0,
+          4
+        ],
+        "start": "20:30",
+        "end": "21:30",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PHYS",
+    "shift": "Evening",
+    "nameEn": "Dr. Taposh Kumar Ghosh",
+    "nameBn": "ডা. তাপস কুমার ঘোষ",
+    "specialtyEn": "Physical Medicine Specialist",
+    "degrees": "MBBS, BCS (Health), MACP, FCPS (Physical Medicine Specialist ), Consultant. Dept. of Physical Medicine",
+    "workPlace": "DMCH",
+    "freshVisit": "800 =",
+    "followUpVisit": "Within 3 days Free After 4 days) Visit: 600",
+    "reportVisit": "After 4 days) Visit: 600 -",
+    "roomExt": "",
+    "attnExt": "T 219",
+    "doctorMobile": "01865473712",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "302",
+    "lift": "Lift 2",
     "serialPhone": "09610910651",
     "notesEn": "",
     "notesBn": "",
@@ -5731,11 +3612,10 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
           0,
           1,
           2,
-          3,
-          4
+          3
         ],
-        "start": "16:00",
-        "end": "22:00",
+        "start": "17:00",
+        "end": "19:00",
         "labelBn": "সন্ধ্যা / বিকাল শিফট",
         "labelEn": "Evening Shift"
       }
@@ -5774,6 +3654,586 @@ export const RAW_DOCTORS: RawDoctorEntry[] = [
         ],
         "start": "17:00",
         "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PSYC",
+    "shift": "Morning & Evening",
+    "nameEn": "Asst. Prof. Dr. Rubaiyat Ferdush",
+    "nameBn": "সহকারী অধ্যাপক ডা. রুবাইয়াত ফেরদৌস",
+    "specialtyEn": "Psychiatry",
+    "degrees": "MBBS, MCPS, FCPS (Psychiatry) Special Training In Sexual Medicine (India), Assistant Professor, Dept. of Psychiatry.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "M-500 = E-1000 =",
+    "followUpVisit": "500 = (After 7 Days )",
+    "reportVisit": "Free (Within 7 days)",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01710952807 / 01994586270",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "202",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          6,
+          1,
+          3
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "NSUR",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Md. Rashidul hasan",
+    "nameBn": "সহকারী অধ্যাপক ডা. মো. রাশিদুল হাসান",
+    "specialtyEn": "Neuro Surgery Brain & spine surgon",
+    "degrees": "MBBS, MS(Neurosurgon), Fellowship in Anterior Skull Base, WSBF, Bengaluru, India. Assistant Professor, Dept. of Neurosurgery, Specialist in Brain & Spine Surgeon. BMDC Reg: A-35496",
+    "workPlace": "DMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "600 = For 30 Days",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01718202878",
+    "chamberOffNotice": "রোগী কল করলে সরাসরি ডাক্তারে নম্বর দিয়ে দিতে হবে। ডাক্তারের সাথে যোগাযোগ করে রোগী আসবে",
+    "bhaban": "bld-3",
+    "room": "204",
+    "lift": "Lift 1",
+    "serialPhone": "01718202878",
+    "notesEn": "Give doctor direct mobile number to caller",
+    "notesBn": "রোগী কল করলে সরাসরি ডাক্তারের মোবাইল নম্বর দিতে হবে",
+    "slots": [
+      {
+        "days": [
+          0,
+          2
+        ],
+        "start": "17:00",
+        "end": "18:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "HPB",
+    "shift": "Evening",
+    "nameEn": "Assoc. Prof. Dr. Akhter Ahmed Shuvo",
+    "nameBn": "সহযোগী অধ্যাপক ডা. আখতার আহমেদ শুভ",
+    "specialtyEn": "General Surgery & Hepatobiliary",
+    "degrees": "MBBS, BCS, FIBS, FCPS (Surgery), FACS (USA), MS (Hepatobiliary & Pancreatic Surgery), Liver Transplant Surgeon (India), Associate Professor & Head of The Dept. Hepatobiliary & Pancreatic Surgeon.",
+    "workPlace": "ShSMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "500 = For 30 Days",
+    "reportVisit": "",
+    "roomExt": "604",
+    "attnExt": "T 215",
+    "doctorMobile": "01612848278 01784383383",
+    "chamberOffNotice": "09- 12- 26 বুধবার থেকে অনির্দিষ্টকালের জন্য চেম্বারের কার্যক্রম বন্ধ থাকবে।",
+    "bhaban": "bld-1",
+    "room": "310",
+    "lift": "Lift 2",
+    "serialPhone": "01575428859",
+    "notesEn": "",
+    "notesBn": "",
+    "leaveSpec": {
+      "startDate": "2026-12-09",
+      "endDate": "2028-12-31",
+      "isIndefinite": true,
+      "reasonBn": "০৯-১২-২৬ বুধবার থেকে অনির্দিষ্টকালের জন্য চেম্বারের কার্যক্রম বন্ধ থাকবে।",
+      "reasonEn": "Chamber closed indefinitely from Wednesday 09-12-2026."
+    },
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3
+        ],
+        "start": "19:30",
+        "end": "20:30",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "ONC",
+    "shift": "Evening",
+    "nameEn": "Prof. Dr. M Sofiul Alam",
+    "nameBn": "অধ্যাপক ডা. এম সফিউল আলম",
+    "specialtyEn": "Oncology",
+    "degrees": "MBBS, DMRT",
+    "workPlace": "MMCH",
+    "freshVisit": "1000 =",
+    "followUpVisit": "500 = For 7 days",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01714821757 01719311676",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "207",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "On Call available",
+    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
+    "slots": [
+      {
+        "days": [
+          4,
+          5,
+          6
+        ],
+        "start": "18:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "ONC",
+    "shift": "Evening",
+    "nameEn": "Dr. Md. Ashraful Alam",
+    "nameBn": "ডা. মো. আশরাফুল আলম",
+    "specialtyEn": "Oncology",
+    "degrees": "MBBS, BCS (Health), MD (Oncology),, Consultant, Dept. of Clinical Oncologist",
+    "workPlace": "IDH, Mohakhali, Dhaka.",
+    "freshVisit": "700 =",
+    "followUpVisit": "After 7 days visit- 700 -",
+    "reportVisit": "Report - Free (Within 7 Days)",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "01771290821",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "317",
+    "lift": "Lift 2",
+    "serialPhone": "01913342823",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          1,
+          3
+        ],
+        "start": "17:00",
+        "end": "19:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "ONC",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. Ashrafur Rahman",
+    "nameBn": "সহকারী অধ্যাপক ডা. আশরাফুর রহমান",
+    "specialtyEn": "Surgical Oncologist",
+    "degrees": "Surgical Oncologist, FCPS (Surgery), MS(Surgical Oncology), Assistant Professor Dept. of Surgical Oncologist",
+    "workPlace": "NICRH",
+    "freshVisit": "800 =",
+    "followUpVisit": "Old Pt.- 500 = (Within 30 Days)",
+    "reportVisit": "Report - 500 = (Within 15 Days)",
+    "roomExt": "204",
+    "attnExt": "*6319",
+    "doctorMobile": "01716048789",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "204",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          1,
+          3
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "HAEM",
+    "shift": "Evening",
+    "nameEn": "Assoc. Prof. Dr. Farzana Rahman",
+    "nameBn": "সহযোগী অধ্যাপক ডা. ফারজানা রহমান",
+    "specialtyEn": "Haematology (Blood)",
+    "degrees": "MBBS, FCPS (Haematology)., Associate Professor, Dept of Haematology",
+    "workPlace": "BSMMU",
+    "freshVisit": "1000 =",
+    "followUpVisit": "",
+    "reportVisit": "",
+    "roomExt": "503",
+    "attnExt": "232/258",
+    "doctorMobile": "01715089854",
+    "chamberOffNotice": "",
+    "bhaban": "bld-2",
+    "room": "203",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          1,
+          3
+        ],
+        "start": "21:00",
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "CNEP",
+    "shift": "Evening",
+    "nameEn": "Assoc. Prof. Dr. A.N.M Saiful Hasan",
+    "nameBn": "সহযোগী অধ্যাপক ডা. এ.এন.এম সাইফুল হাসান",
+    "specialtyEn": "Child Nephrology",
+    "degrees": "MBBS, BCS(Health), MD (Nephrology) Associate Professor, Dept. of Child Nephrology & Child Specialist",
+    "workPlace": "DCIMCH",
+    "freshVisit": "700 =",
+    "followUpVisit": "",
+    "reportVisit": "300 =",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "01720212987",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "—",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          4,
+          5
+        ],
+        "start": "18:00",
+        "end": "20:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "CHAE",
+    "shift": "Evening",
+    "nameEn": "Assoc. Prof. Dr. Manifa Afrin",
+    "nameBn": "সহযোগী অধ্যাপক ডা. মনিফা আফরিন",
+    "specialtyEn": "Pediatrics, Haematology & Oncology",
+    "degrees": "MBBS, DCH, MD (Pediatric), Higher Training in Paediatric ICU (IPGMR, Chandigarh, India), Associate Professor, Dept. of Paediatrics. Child Specialist & Neonatologist. BMDC Reg: A-32719",
+    "workPlace": "UMC, Dhaka",
+    "freshVisit": "800 =",
+    "followUpVisit": "400 = For 30 Days",
+    "reportVisit": "0 For 15 Days",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "01712089368",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "309",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "20:00",
+        "end": "21:30",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "CHAE",
+    "shift": "Morning",
+    "nameEn": "Asst. Prof. Dr. Umme Nusrat Ara",
+    "nameBn": "সহকারী অধ্যাপক ডা. উম্মে নুসরাত আরা",
+    "specialtyEn": "Pediatrics, Haematology & Oncology",
+    "degrees": "MBBS, MD (Paediatric Haematology & Oncology) Assistant Professor, Dept of Paediatric Haematology & Oncology. BMDC Reg: A-64844",
+    "workPlace": "Dhaka Shishu Hospital (DCIMCH)",
+    "freshVisit": "700 =",
+    "followUpVisit": "500 = (Within 30 days)",
+    "reportVisit": "Free (Within 7 days)",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "01716966419",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "309",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          5
+        ],
+        "start": "14:30",
+        "end": "15:30",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          0,
+          2,
+          4
+        ],
+        "start": "14:00",
+        "end": "15:00",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PSUR",
+    "shift": "Morning & Evening",
+    "nameEn": "Assoc. Prof. Dr. Md. Shamsuzzaman Khan",
+    "nameBn": "সহযোগী অধ্যাপক ডা. মো. শামসুজ্জামান খান",
+    "specialtyEn": "Paediatrics Surgery",
+    "degrees": "MBBS,MS (Paediatrics Surgery), Associate Professor, Dept. of Peadiatric Surgery.",
+    "workPlace": "DCIMCH",
+    "freshVisit": "800 =",
+    "followUpVisit": "After 7 days visit- 800 -",
+    "reportVisit": "Free (Within 7 Days)",
+    "roomExt": "",
+    "attnExt": "T 218 / 200/283",
+    "doctorMobile": "01716108000",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "320",
+    "lift": "Lift 2",
+    "serialPhone": "01913342823",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "09:00",
+        "end": "13:30",
+        "labelBn": "সকাল শিফট",
+        "labelEn": "Morning Shift"
+      },
+      {
+        "days": [
+          0,
+          2,
+          4
+        ],
+        "start": "17:00",
+        "end": "18:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PSUR",
+    "shift": "Evening",
+    "nameEn": "Assoc. Prof. Dr. Samiul Hasan",
+    "nameBn": "সহযোগী অধ্যাপক ডা. সামিউল হাসান",
+    "specialtyEn": "Pediatric Surgery & Pediatric Urology",
+    "degrees": "MBBS, MS (Peadiatric Surgery), Associate Professor, Dept. of Peadiatric and Neonatal Surgery. Neonatal, Peadiatric Surgery & Peadiatric Urology Specialist.",
+    "workPlace": "BD Shisu Hospital",
+    "freshVisit": "1000 =",
+    "followUpVisit": "500 = For 2-3 Months",
+    "reportVisit": "Free for 7 Days",
+    "roomExt": "",
+    "attnExt": "*6319",
+    "doctorMobile": "01712886034",
+    "chamberOffNotice": "",
+    "bhaban": "bld-3",
+    "room": "203",
+    "lift": "Lift 1",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "17:00",
+        "end": "19:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PSUR",
+    "shift": "Evening",
+    "nameEn": "Asst. Prof. Dr. S.M Nazmul Islam",
+    "nameBn": "সহকারী অধ্যাপক ডা. এস.এম নাজমুল ইসলাম",
+    "specialtyEn": "(Pediatric Surgery)",
+    "degrees": "MBBS, MS (Pediatric Surgery)",
+    "workPlace": "BSHI",
+    "freshVisit": "800 =",
+    "followUpVisit": "300 = for 7 Days",
+    "reportVisit": "",
+    "roomExt": "",
+    "attnExt": "T 218",
+    "doctorMobile": "",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "309",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "20:00",
+        "end": "22:00",
+        "labelBn": "সন্ধ্যা / বিকাল শিফট",
+        "labelEn": "Evening Shift"
+      }
+    ]
+  },
+  {
+    "deptCode": "PLAS",
+    "shift": "Evening",
+    "nameEn": "Assoc. Prof. Dr. M. A. Hamid (Palash)",
+    "nameBn": "সহযোগী অধ্যাপক ডা. এম. এ. হামিদ (পলাশ)",
+    "specialtyEn": "Plastic Surgery & Burn",
+    "degrees": "MBBS (DMC), BCS (Health). FCPS (Plastic Surgery), Associate Professor, Dept. Plastic Surgery & Burn. Fellowship in Microsurgery & Cancer Reconstruction (Japan) Specialist in Plastic & Cosmetic Surgery",
+    "workPlace": "SHNI of Burn & Plastic Surgery",
+    "freshVisit": "1000 =",
+    "followUpVisit": "",
+    "reportVisit": "500 = (Within 7 days)",
+    "roomExt": "204",
+    "attnExt": "T 219",
+    "doctorMobile": "01712132376",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "322",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "On Call available",
+    "notesBn": "অন কল (On Call) সুবিধা রয়েছে",
+    "slots": [
+      {
+        "days": [
+          6,
+          1,
+          3
+        ],
+        "start": "18:00",
+        "end": "20:00",
+        "labelBn": "সন্ধ্যা শিফট (রবি, মঙ্গল, বৃহঃ অন কল)",
+        "labelEn": "Evening (Sun, Tue, Thu On Call)"
+      }
+    ]
+  },
+  {
+    "deptCode": "VASC",
+    "shift": "Evening",
+    "nameEn": "Assoc. Prof. Dr. Anisuzzaman",
+    "nameBn": "সহযোগী অধ্যাপক ডা. আনিসুজ্জামান",
+    "specialtyEn": "Vascular Surgery & Cardiac Surgery",
+    "degrees": "MBBS (DMC), MS (BSMMU), FACS (USA), Fellow, WHO (Escorts,Delhi), BCS (Health). Advance Training in Cardiac Surgery, Special Expertise in Aorta & Venacava Surgery. Associate Professor, Dept. of Cardiovascular & Surgery. Heart, Vascular Surgery, Doppler & Endovascular Specialist.",
+    "workPlace": "NICVD",
+    "freshVisit": "1000 =",
+    "followUpVisit": "500 = For 30 Days",
+    "reportVisit": "",
+    "roomExt": "404",
+    "attnExt": "T 219",
+    "doctorMobile": "01717180057",
+    "chamberOffNotice": "",
+    "bhaban": "bld-1",
+    "room": "322",
+    "lift": "Lift 2",
+    "serialPhone": "09610910651",
+    "notesEn": "",
+    "notesBn": "",
+    "slots": [
+      {
+        "days": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "start": "20:00",
+        "end": "21:30",
         "labelBn": "সন্ধ্যা / বিকাল শিফট",
         "labelEn": "Evening Shift"
       }
@@ -6220,20 +4680,22 @@ export function buildRealDcimchCatalog(): {
     const docCode = `DCIM-${String(101 + idx)}`;
     const serialPhone = raw.serialPhone || DEPT_PHONE_MAP[raw.deptCode] || FULL_HOTLINE_NUMBER;
 
-    let designationEn = 'Consultant';
-    let designationBn = 'কনসালটেন্ট';
-    if (raw.nameEn.startsWith('Prof.')) {
-      designationEn = 'Professor';
-      designationBn = 'অধ্যাপক';
-    } else if (raw.nameEn.startsWith('Assoc. Prof.')) {
-      designationEn = 'Associate Professor';
-      designationBn = 'সহযোগী অধ্যাপক';
-    } else if (raw.nameEn.startsWith('Asst. Prof.')) {
-      designationEn = 'Assistant Professor';
-      designationBn = 'সহকারী অধ্যাপক';
-    } else if (raw.deptCode === 'NUTR' && !raw.nameEn.startsWith('Dr.')) {
-      designationEn = 'Senior Nutritionist';
-      designationBn = 'সিনিয়র পুষ্টিবিদ';
+    let designationEn = raw.designationEn || 'Consultant';
+    let designationBn = raw.designationBn || 'কনসালটেন্ট';
+    if (!raw.designationEn && !raw.designationBn) {
+      if (raw.nameEn.startsWith('Prof.')) {
+        designationEn = 'Professor';
+        designationBn = 'অধ্যাপক';
+      } else if (raw.nameEn.startsWith('Assoc. Prof.')) {
+        designationEn = 'Associate Professor';
+        designationBn = 'সহযোগী অধ্যাপক';
+      } else if (raw.nameEn.startsWith('Asst. Prof.')) {
+        designationEn = 'Assistant Professor';
+        designationBn = 'সহকারী অধ্যাপক';
+      } else if (raw.deptCode === 'NUTR' && !raw.nameEn.startsWith('Dr.')) {
+        designationEn = 'Senior Nutritionist';
+        designationBn = 'সিনিয়র পুষ্টিবিদ';
+      }
     }
 
     const treated = resolveTreatedConditions(raw);

@@ -62,13 +62,13 @@ export async function createInitialSeedSnapshot(): Promise<DatabaseSnapshot> {
 
   const activityLogs: ActivityLog[] = [
     {
-      id: 'log-init-v10',
+      id: 'log-init-v11',
       userId: 'usr-admin-1',
       username: 'admin',
       role: 'ADMIN',
       action: 'CREATE',
       entityType: 'SYSTEM',
-      entityId: 'seed-v10',
+      entityId: 'seed-v11',
       summaryBn: `DCIMCH পূর্ণাঙ্গ ডিরেক্টরি ও USG/Echo রোস্টার লোড করা হয়েছে (${catalog.doctors.length} জন ডাক্তার, ${catalog.departments.length}টি বিভাগ)`,
       summaryEn: `Loaded complete DCIMCH Doctor Directory & USG/Echo Roster (${catalog.doctors.length} doctors across ${catalog.departments.length} departments)`,
       timestamp: new Date().toISOString(),
@@ -76,7 +76,7 @@ export async function createInitialSeedSnapshot(): Promise<DatabaseSnapshot> {
   ];
 
   return {
-    version: 10,
+    version: 11,
     exportedAt: new Date().toISOString(),
     users,
     departments: catalog.departments,

@@ -25,7 +25,7 @@ import { verifyPassword } from '../utils/crypto';
 
 const DB_NAME = 'DCIMCH_Offline_DB';
 const DB_VERSION = 1;
-const CURRENT_DATA_VERSION = 10;
+const CURRENT_DATA_VERSION = 11;
 const STORE_KEY = 'snapshot_v1';
 const OBJECT_STORE = 'directory_state';
 const AUTO_BACKUP_KEY = 'dcimch_auto_backup_v1';
@@ -356,7 +356,7 @@ export async function initializeOfflineDatabase(): Promise<DatabaseSnapshot> {
     let nextChambers = existing.chambers || seed.chambers;
     let nextDoctorLeaves = existing.doctorLeaves || [];
 
-    if (prevVersion < 9) {
+    if (prevVersion < 11) {
       migratedDepartments = seed.departments;
       migratedSpecialists = seed.specialists;
       nextBuildings = seed.buildings;
