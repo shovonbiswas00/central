@@ -298,11 +298,61 @@ async function startServer() {
   });
 
   if (process.env.NODE_ENV !== 'production') {
+    process.env.DISABLE_HMR = 'true';
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      server: { middlewareMode: true, hmr: false, ws: false },
       appType: 'spa',
     });
+
+    app.use((req, res, next) => {
+      if (req.path !== '/@vite/client') {
+        next();
+        return;
+      }
+
+      delete req.headers['if-none-match'];
+      const chunks: Buffer[] = [];
+      const origWrite = res.write.bind(res);
+      const origEnd = res.end.bind(res);
+
+      res.write = ((chunk: unknown, ...args: unknown[]) => {
+        if (chunk) {
+          chunks.push(
+            Buffer.isBuffer(chunk) ? chunk : Buffer.from(String(chunk))
+          );
+        }
+        const cb = args.find((a) => typeof a === 'function') as (() => void) | undefined;
+        if (cb) cb();
+        return true;
+      }) as typeof res.write;
+
+      res.end = ((chunk?: unknown, ...args: unknown[]) => {
+        if (chunk && typeof chunk !== 'function') {
+          chunks.push(
+            Buffer.isBuffer(chunk) ? chunk : Buffer.from(String(chunk))
+          );
+        }
+        const raw = Buffer.concat(chunks).toString('utf8');
+        const patched = raw.replace(
+          /let wsTransport = createWebSocketModuleRunnerTransport\(\{[\s\S]*?\}\);/,
+          'let wsTransport = { async connect() {}, async disconnect() {}, send() {} };'
+        );
+        res.removeHeader('Content-Length');
+        res.removeHeader('ETag');
+        res.setHeader('Content-Length', Buffer.byteLength(patched, 'utf8'));
+        res.write = origWrite;
+        res.end = origEnd;
+        const cb =
+          typeof chunk === 'function'
+            ? (chunk as () => void)
+            : (args.find((a) => typeof a === 'function') as (() => void) | undefined);
+        return origEnd(patched, 'utf8', cb);
+      }) as typeof res.end;
+
+      next();
+    });
+
     app.use(vite.middlewares);
   } else {
     const distDir = path.resolve(__dirname, 'dist');
